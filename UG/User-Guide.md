@@ -1,3 +1,4 @@
-[[assets/logo-header.png]] wxRuby3
+[[assets/logo-header.png]] 
+wxRuby3
 
 # Contents
