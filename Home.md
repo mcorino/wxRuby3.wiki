@@ -56,5 +56,7 @@ would display the following rudimentary Ruby GUI applications on Windows, MacOSX
 
 [[assets/hello_world_combi.png]]
 
+For all details concerning the various ins and outs of the wxRuby3 framework be sure to carefully read the
+[[User Guide|User-Guide]].
 
-[[User-Guides]]
+Details concerning all available classes and methods can be found in the [Reference documentation](https://mcorino.github.io/wxRuby3). 
