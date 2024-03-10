@@ -54,6 +54,7 @@ end
 
 would display the following rudimentary Ruby GUI applications on Windows, MacOSX and Linux (GTK):
 
-[[assets/hello_world.png]]
+[[assets/hello_world_combi.png]]
+
 
 [[User-Guides]]
