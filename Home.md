@@ -1,7 +1,7 @@
----
-title: wxRuby3 Home
----
+[[assets/logo.png]]
 
 Welcome to the wxRuby3 wiki!
 
-[[User Guides|UG_Index]]
+# Contents
+
+[[User-Guides]]
