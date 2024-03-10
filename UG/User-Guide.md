@@ -1,7 +1,7 @@
 
 wxRuby3
 
-![logo](assets/logo.png)
+![logo](assets/logo-header.png)
 
 # Contents
 
