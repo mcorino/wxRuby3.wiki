@@ -1,6 +1,6 @@
 
 <img align="center" src="assets/logo-header.png">
-[[About|Home]] &nbsp;&nbsp;&nbsp;&nbsp; a
+ &nbsp;&nbsp;&nbsp;&nbsp; [[About|Home]] &nbsp;&nbsp;&nbsp;&nbsp; [[HowTo|HowTo]] &nbsp;&nbsp;&nbsp;&nbsp; [[FAQ]] &nbsp;&nbsp;&nbsp;&nbsp; [Reference documentation](https://mcorino.github.io/wxRuby3)
 
 # Introduction
 
