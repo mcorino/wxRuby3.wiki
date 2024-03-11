@@ -6,16 +6,16 @@
 
 # Basics
 
-To create an application with wxRuby3 you need to require the wxRuby3 libraries:
+To create an application with wxRuby you need to require the wxRuby libraries:
 
 ```ruby
 require 'wx'
 ```
 
-Next would be the application code and a main entry point. With wxRuby3 (as with wxWidgets) the entry
+Next would be the application code and a main entry point. With wxRuby (as with wxWidgets) the entry
 point is mostly just a simple call to start the applications event loop (as we're talking about event
 based GUI applications here).
-In wxRuby3 the Wx::App class provides some typically Ruby-style magic to make this as easy as possible.
+In wxRuby the Wx::App class provides some typically Ruby-style magic to make this as easy as possible.
 
 Using this the simplest Hello World application could be:
 
@@ -24,7 +24,7 @@ require 'wx'
 Wx::App.run { puts 'Hello world!' }
 ```
 
-As you can see there is no obligation to create an instance of the Wx::App class in wxRuby3 for
+As you can see there is no obligation to create an instance of the Wx::App class in wxRuby for
 (admittedly extremely) simple applications. Calling the #run class method with a block will suffice.<br>
 The class method will create an instance of the generic Wx::App class under the hood and use the
 provided block as the #on_init callback. As the code inside the block returns a false-type value (#puts
@@ -74,7 +74,7 @@ end
 
 When creating #on_init/#on_exit methods it is important to understand that those would not be overrides (as is the case
 with wxWidgets itself). The base Wx::App class actually does not define these methods so it's also not needed (even not possible)
-to call `super` in the implementation. The wxRuby3 application class implementation will call the wxWidget OnInit base implementation
+to call `super` in the implementation. The wxRuby application class implementation will call the wxWidget OnInit base implementation
 itself and after successful completion check for the existence of an #on_init method (which could also be 'automagicallly'
 created from a block passed to #run) and call that if available or terminate the application if not. The
 exit sequence of executions are similar but reversed (first a possible #on_exit method and than the wxWidgets base OnExit).
@@ -91,13 +91,13 @@ calling `Wx.get_app`.
 
 # Modules
 
-The toplevel module of the wxRuby3 library is the `Wx` module and when using `require 'wx'` to load the wxRuby3 library
+The toplevel module of the wxRuby library is the `Wx` module and when using `require 'wx'` to load the wxRuby library
 **all** constants and classes are loaded and can be accessed from that scope like `Wx::Frame` or `Wx::RichTextCtrl`
-like previous versions of wxRuby3 supported.
+like previous versions of wxRuby supported.
 
-With the current wxRuby3 library however a more modular approach has been used similar to wxWidgets itself which
+With the current wxRuby library however a more modular approach has been used similar to wxWidgets itself which
 distributes implementations over various sub-modules. These sub-modules can be loaded separately to provide more control.
 The core module still provides the toplevel `Wx` namespace and all classes and constants declared in that namespace.
 All other modules add to that (and **all** require the core module).
 
-See [[wxRuby3 Modules|User-Guide-:-wxRuby3-Modules]] for more details on wxRuby3 sub-modules.
+See [[wxRuby Modules|User-Guide-:-wxRuby-Modules]] for more details on wxRuby sub-modules.

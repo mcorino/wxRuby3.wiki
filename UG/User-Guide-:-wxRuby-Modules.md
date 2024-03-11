@@ -10,14 +10,14 @@ Previous wxRuby implementations provided a single toplevel module approach for t
 option. Including `require 'wx'` in any application would load the entire wxRuby library and make all classes, module
 methods and constants available under the `Wx` toplevel module.
 
-The wxRuby3 project however implements a more modular approach similar to wxWidgets itself which distributes
+The wxRuby project however implements a more modular approach similar to wxWidgets itself which distributes
 implementations over various sub-modules. These sub-modules can be loaded separately to provide more control.
 The core module still provides the toplevel `Wx` namespace and all classes and constants declared in that namespace.
 All other modules add to that (and **all** require the core module).
 
 # Loading and Naming scopes
 
-The *old* **all-in-one** approach in still supported with the wxRuby3 project. Using
+The *old* **all-in-one** approach in still supported with the wxRuby project. Using
 
 ```ruby
 require 'wx'
@@ -171,7 +171,7 @@ wxWidgets wxStyledTextCtrl control (Scintilla integration) like:
 # Feature dependencies
 
 Availability of wxRuby packages is controlled by the wxWidget feature switches. The default build options will
-include all platform supported features but in case of building wxRuby for customized wxWidgets builds the wxRuby3
+include all platform supported features but in case of building wxRuby for customized wxWidgets builds the wxRuby
 build procedures will take the wxWidgets settings into account.
 
 If for instance wxWidgets was built without Html support (using the configure `--disable-html` switch) the wxRuby

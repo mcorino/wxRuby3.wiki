@@ -54,4 +54,6 @@ modularization and more explicit typing of (especially) enums. Also wxRuby3 excl
 versions of wxWidgets (>= 3.2) and Ruby (>= 2.5) so there are some shifts from that as well. All in all though,
 people that once took a stab at looking at wxRuby(2) should not have much problems getting up to speed again.
 
-Read [[Quick start|User-Guide-:-Quick-start]] to learn about how to start writing wxRuby3 applications.
+For simplicity we will refer to wxRuby3 as wxRuby from now on.
+
+Read [[Quick start|User-Guide-:-Quick-start]] to learn about how to start writing wxRuby applications.
