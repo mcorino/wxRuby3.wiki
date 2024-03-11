@@ -2,13 +2,11 @@
 
 == About
 
-++++
-<img align="center" role="left" src="assets/logo.png?raw=true"/>
-<h3 role="right">Welcome to the wxRuby3 wiki!<h3/>
-++++
+|===
 
-[.title]
-Hello
+| image:assets/logo.png[role="left text-center"] | Welcome to the wxRuby3 wiki!
+
+|===
 
 === What is wxRuby3
 
