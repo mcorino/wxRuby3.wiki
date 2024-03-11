@@ -4,7 +4,7 @@
 
 ++++
 <img align="center" role="left" src="assets/logo.png?raw=true"/>
-<h3>Welcome to the wxRuby3 wiki!<h3/>
+<span style="font-size:2em">Welcome to the wxRuby3 wiki!<span/>
 ++++
 
 === What is wxRuby3
