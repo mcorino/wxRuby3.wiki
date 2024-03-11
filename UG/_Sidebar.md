@@ -29,3 +29,8 @@
   - [[Event life cycles!|User-Guide-:-wxRuby-Event-Handling#event-life-cycles]]
 - [[Geometry|User-Guide-:-Geometry]]
 - [[Colour and Font|User-Guide-:-Colour-and-Font]]
+- [[wxRuby Extensions|User-Guide-:-wxRuby-Extensions]]
+  - [[Keyword constructors|User-Guide-:-wxRuby-Extensions#keyword-constructors]]
+  - [[Ruby-style accessors|User-Guide-:-wxRuby-Extensions#ruby-style-accessors]]
+- [[Exception Handling|User-Guide-:-Exception-Handling]]
+- [[Locating and loading art|User-Guide-:-Locating-and-loading-art]]
