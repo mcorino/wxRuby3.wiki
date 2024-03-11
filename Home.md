@@ -1,8 +1,6 @@
-Welcome to the wxRuby3 wiki!
-
 # About
 
-[[assets/logo.png]]
+![logo](assets/logo-about.png)
 
 ## What is wxRuby3
 
