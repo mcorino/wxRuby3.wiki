@@ -97,4 +97,4 @@ distributes implementations over various sub-modules. These sub-modules can be l
 The core module still provides the toplevel `Wx` namespace and all classes and constants declared in that namespace.
 All other modules add to that (and **all** require the core module).
 
-See [[wxRuby3 Modules|wxRuby3-Modules]] for more details on wxRuby3 sub-modules.
+See [[wxRuby3 Modules|User-Guide-:-wxRuby3-Modules]] for more details on wxRuby3 sub-modules.
