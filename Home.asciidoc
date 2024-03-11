@@ -5,7 +5,7 @@
 [frame="none",grid="none"]
 |===
 
-| image:assets/logo.png[role="left text-center"] | Welcome to the wxRuby3 wiki! |
+| image:assets/logo.png[role="left text-center"] | Welcome to the wxRuby3 wiki!
 
 |===
 
