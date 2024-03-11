@@ -1,5 +1,5 @@
 
-![logo](assets/logo-header.png)
+![logo](assets/logo-header.png)     wxRuby3
 
 # Introduction
 
