@@ -1,5 +1,8 @@
 
-![logo](assets/logo-header.png) [[About|Home]]
+<p align="center">
+  <img role="right" width="460" height="300" src="assets/logo-header.png">
+  wxRuby3
+</p>
 
 # Introduction
 
