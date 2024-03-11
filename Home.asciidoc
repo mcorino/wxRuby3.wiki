@@ -2,6 +2,7 @@
 
 == About
 
+[.title]
 ++++
 <img align="center" role="left" src="assets/logo.png?raw=true"/>
 <span class="title medium">Welcome to the wxRuby3 wiki!<span/>
