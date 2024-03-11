@@ -8,6 +8,9 @@
 <span class="title medium">Welcome to the wxRuby3 wiki!<span/>
 ++++
 
+[.title]
+Hello
+
 === What is wxRuby3
 
 **wxRuby3** is a (mostly) native extension library for Ruby based on the mature wxWidgets GUI toolkit for C++ 
