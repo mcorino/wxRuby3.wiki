@@ -27,3 +27,5 @@
   - [[Event insertion|User-Guide-:-wxRuby-Event-Handling#event-insertion]]
   - [[Asynchronous execution|User-Guide-:-wxRuby-Event-Handling#asynchronous-execution]]
   - [[Event life cycles!|User-Guide-:-wxRuby-Event-Handling#event-life-cycles]]
+- [[Geometry|User-Guide-:-Geometry]]
+- [[Colour and Font|User-Guide-:-Colour-and-Font]]
