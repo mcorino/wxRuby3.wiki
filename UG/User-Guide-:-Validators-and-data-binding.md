@@ -131,10 +131,10 @@ useful to implement a custom, persistent, storage solution.
 
 ## Wx::GenericValidator
 
-The [Wx::GenericValidator]((https://mcorino.github.io/wxRuby3/Wx/GenericValidator.html)) class provides an extendable standard implementation for data binding in combination with a
+The [Wx::GenericValidator](https://mcorino.github.io/wxRuby3/Wx/GenericValidator.html) class provides an extendable standard implementation for data binding in combination with a
 large collection of controls (see class documentation).
-The implementation provides a standard accessor [Wx::GenericValidator#value]((https://mcorino.github.io/wxRuby3/Wx/GenericValidator.html#value-instance_method)) to get the data value collected
+The implementation provides a standard accessor [Wx::GenericValidator#value](https://mcorino.github.io/wxRuby3/Wx/GenericValidator.html#value-instance_method) to get the data value collected
 from the associated window or set the data to transfer to the associated window.
 
-To add support for any control unsupported by the standard implementation the method [Wx::GenericValidator.define_handler]((https://mcorino.github.io/wxRuby3/Wx/GenericValidator.html#define_handler-class_method))
+To add support for any control unsupported by the standard implementation the method [Wx::GenericValidator.define_handler](https://mcorino.github.io/wxRuby3/Wx/GenericValidator.html#define_handler-class_method)
 is provided (see documentation for an example).
