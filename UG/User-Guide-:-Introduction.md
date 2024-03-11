@@ -1,6 +1,6 @@
 
 <img align="center" src="assets/logo-header.png">
-wxRuby3
+[[About|Home]] 
 
 # Introduction
 
