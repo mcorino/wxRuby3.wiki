@@ -4,7 +4,7 @@
   - [[What is wxRuby3?|User-Guide-:-Introduction#What-is-wxruby3]]
 - [[Quick start|User-Guide-:-Quick-start]]
   - [[Basics|User-Guide-:-Quick-start#Basics]]
-  - [[The application class|Quick-start#The-application-class]]
+  - [[The application class|User-Guide-:-Quick-start#The-application-class]]
   - [[Modules|User-Guide-:-Quick-start#Modules]]
 - [[wxRuby3 Modules|User-Guide-:-wxRuby3-Modules]]
   - [[Introduction|User-Guide-:-wxRuby3-Modules#Introduction]]
