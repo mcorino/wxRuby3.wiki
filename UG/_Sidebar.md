@@ -34,3 +34,5 @@
   - [[Ruby-style accessors|User-Guide-:-wxRuby-Extensions#ruby-style-accessors]]
 - [[Exception Handling|User-Guide-:-Exception-Handling]]
 - [[Locating and loading art|User-Guide-:-Locating-and-loading-art]]
+- [[Drawing and Device Contexts|User-Guide-:-Drawing-and-Device-Contexts]]
+- [[Client data with wxRuby|User-Guide-:-Client-Data]]
