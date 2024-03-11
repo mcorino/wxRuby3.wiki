@@ -46,7 +46,7 @@ require 'wx/grid' # load wxRuby Wx::GRID module - provides Grid control
 require 'wx/rtc'  # load wxRuby Wx::RTC module - provides RichText control 
 ```
 
-# Modules
+# The Modules
 
 Currently the following modules have been implemented.
 
