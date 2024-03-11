@@ -36,3 +36,4 @@
 - [[Locating and loading art|User-Guide-:-Locating-and-loading-art]]
 - [[Drawing and Device Contexts|User-Guide-:-Drawing-and-Device-Contexts]]
 - [[Client data with wxRuby|User-Guide-:-Client-Data]]
+- [[Validators and data binding|User-Guide-:-Validators-and-data-binding]]

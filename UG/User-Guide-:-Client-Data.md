@@ -53,7 +53,7 @@ Regard the following example.
     # ... do something else with frame
 ```
 
-In this case standard Ruby object are attached. After attachment the object can be retrieved using a call to `get_client_data`
+In this case standard Ruby objects are attached. After attachment the object can be retrieved using a call to `get_client_data`
 anywhere access to the frame instance is available.
 
 Using a specially derived (or adapted) object a developer can handle specific logic after the object has been unlinked
