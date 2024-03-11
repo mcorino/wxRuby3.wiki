@@ -1,6 +1,6 @@
 
-<p align="center">
-  <img role="right" src="assets/logo-header.png">
+<p>
+  <img align="center" role="right" src="assets/logo-header.png">
   wxRuby3
 </p>
 
