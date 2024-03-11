@@ -37,3 +37,5 @@
 - [[Drawing and Device Contexts|User-Guide-:-Drawing-and-Device-Contexts]]
 - [[Client data with wxRuby|User-Guide-:-Client-Data]]
 - [[Validators and data binding|User-Guide-:-Validators-and-data-binding]]
+- [[Configuration support|User-Guide-:-Configuration-support]]
+- [[Persistence support|User-Guide-:-Persistence-support]]
