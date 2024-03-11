@@ -1,3 +1,10 @@
 
 - [[Introduction|User-Guide#Introduction]]
 - [[Quick start|Quick-start]]
+  - [[Basics|Quick-start#Basics]]
+  - [[The application class|Quick-start#The-application-class]]
+  - [[Modules|Quick-start#Modules]]
+- [[wxRuby3 Modules|wxRuby3-Modules]]
+  - [[Introduction|wxRuby3-Modules#Introduction]]
+  - [[Loading and Naming scopes|wxRuby3-Modules#Loading-and-naming-scopes]]
+  - [[Modules|wxRuby3-Modules#Modules]]
