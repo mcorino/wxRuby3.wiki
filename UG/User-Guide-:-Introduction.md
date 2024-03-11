@@ -1,6 +1,6 @@
 
 <img align="center" src="assets/logo-header.png">
-[[About|Home]] 
+[[About|Home]] &nbsp; a
 
 # Introduction
 
