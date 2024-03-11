@@ -2,8 +2,9 @@
 
 == About
 
-image::assets/logo.png[float="right"]
-
+++++
+<img align="center" role="left" src="assets/logo.png?raw=true"/>
+++++
 Welcome to the wxRuby3 wiki!
 
 === What is wxRuby3
