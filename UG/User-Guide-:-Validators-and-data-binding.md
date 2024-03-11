@@ -37,8 +37,8 @@ text = Wx::TextCtrl.new(parent, MY_TEXT_ID)
 text.set_validator(MyTextValidator.new)
 ```
 
-The derived, specialized, validator classes [Wx::TextValidator](https://mcorino.github.io/wxRuby3/Wx/TextValidator.html, 
-[Wx::IntegerValidator](https://mcorino.github.io/wxRuby3/Wx/IntegerValidator.html, 
+The derived, specialized, validator classes [Wx::TextValidator](https://mcorino.github.io/wxRuby3/Wx/TextValidator.html), 
+[Wx::IntegerValidator](https://mcorino.github.io/wxRuby3/Wx/IntegerValidator.html), 
 [Wx::UnsignedValidator](https://mcorino.github.io/wxRuby3/Wx/UnsignedValidator.html) and
 [Wx::FloatValidator](https://mcorino.github.io/wxRuby3/Wx/FloatValidator.html) all have implementations that can be configured through specific options and do not
 normally require an override to be defined.
