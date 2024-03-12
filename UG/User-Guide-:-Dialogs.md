@@ -13,7 +13,7 @@ leaves the declaration scope.<br>
 This kind of construct does not exist in Ruby where everything is dynamically allocated and garbage collection normally
 takes care of releasing objects that have gone *'out of scope'*.
 
-Like any non-owned, non-toplevel windows as discussed [here](User-Guide-:-wxRuby-Life-Cycles) this means dialogs should be explicitly
+Like any non-owned, non-toplevel windows as discussed [[here|User-Guide-:-wxRuby-Life-Cycles]] this means dialogs should be explicitly
 destroyed in program code as appropriate like:
 
 ```ruby
