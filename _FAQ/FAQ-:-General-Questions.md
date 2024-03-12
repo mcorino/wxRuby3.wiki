@@ -7,16 +7,16 @@
 # General Questions
 
 - [What is wxRuby3?](#what-is-ruby3)
-- [Can I use wxRuby3 for proprietary or open source projects?](#Can I use wxRuby3 for proprietary or open source projects)
-- [[What is the origin of wxRuby3?|#What is the origin of wxRuby3]]
-- [[How is wxRuby3 supported?|#How is wxRuby3 supported]]
-- [[What platforms are supported by wxRuby3?|#What platforms are supported by wxRuby3]]
-- [[What features does wxRuby3 support?|#What features does wxRuby3 support]]
-- [[Does wxRuby3 support platform-specific features?|#Does wxRuby3 support platform-specific features]]
-- [[How is wxRuby3 developed?|#How is wxRuby3 developed]]
-- [[How do I get wxRuby3?|#How do I get wxRuby3]]
-- [[How do I use wxRuby3|#How do I use wxRuby3]]
-- [[Can I help?|#Can I help]]
+- [Can I use wxRuby3 for proprietary or open source projects?](#Can-I-use-wxRuby3-for-proprietary-or-open-source-projects)
+- [What is the origin of wxRuby3?](#What-is-the-origin-of-wxRuby3)
+- [How is wxRuby3 supported?](#How-is-wxRuby3-supported)
+- [What platforms are supported by wxRuby3?](#What-platforms-are-supported-by-wxRuby3)
+- [What features does wxRuby3 support?](#What-features-does-wxRuby3-support)
+- [Does wxRuby3 support platform-specific features?](#Does-wxRuby3-support-platform-specific-features)
+- [How is wxRuby3 developed?](#How-is-wxRuby3-developed)
+- [How do I get wxRuby3?](#How-do-I-get-wxRuby3)
+- [How do I use wxRuby3](#How-do-I-use-wxRuby3)
+- [Can I help?](#Can-I-help)
 
 ## What is wxRuby3?
 
