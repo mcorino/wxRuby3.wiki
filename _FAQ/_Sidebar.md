@@ -14,6 +14,11 @@
 
 
 - [[Common runtime questions|FAQ-:-Common-runtime-questions]]
+  - [[How do Windows get destroyed?|FAQ-:-Common-runtime-questions#How-do-Windows-get-destroyed]]
+  - [[Why does my control get so big?|FAQ-:-Common-runtime-questions#Why-does-my-control-get-so-big]]
+  - [[How to create and use custom events?|FAQ-:-Common-runtime-questions#How-to-create-and-use-custom-events]]
+  - [[How do I control the TAB order of the window controls?|FAQ-:-Common-runtime-questions#How-do-I-control-the-TAB-order-of-the-window-controls]]
+  - [[Why does my dialog not close after I press `[ESC]`?|FAQ-:-Common-runtime-questions#Why-does-my-dialog-not-close-after-I-press-ESC]]
 
 
 - [[Platform specific questions|FAQ-:-Platform-specific-questions]]

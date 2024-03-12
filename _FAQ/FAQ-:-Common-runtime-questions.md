@@ -58,6 +58,6 @@ or [Wx::Window#move_after_in_tab_order](https://mcorino.github.io/wxRuby3/Wx/Win
 to change the position of a child window in the TAB order.<br>
 By default the TAB order is the same as the order of creation.
 
-## Why does my dialog not close after I press `[ESC]`
+## Why does my dialog not close after I press `[ESC]`?
 
 Dialogs only close on pressing `[ESC]` if and only if they have a button with id `Wx::ID_CANCEL`.
