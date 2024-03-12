@@ -1,5 +1,16 @@
 
 - [[General Questions|FAQ-:-General-Questions]]
+  - [[What is wxRuby3?|FAQ-:-General-Questions#what-is-ruby3]]
+  - [[Can I use wxRuby3 for proprietary or open source projects?|FAQ-:-General-Questions#Can-I-use-wxRuby3-for-proprietary-or-open-source-projects]]
+  - [[What is the origin of wxRuby3?|FAQ-:-General-Questions#What-is-the-origin-of-wxRuby3]]
+  - [[How is wxRuby3 supported?|FAQ-:-General-Questions#How-is-wxRuby3-supported]]
+  - [[What platforms are supported by wxRuby3?|FAQ-:-General-Questions#What-platforms-are-supported-by-wxRuby3]]
+  - [[What features does wxRuby3 support?|FAQ-:-General-Questions#What-features-does-wxRuby3-support]]
+  - [[Does wxRuby3 support platform-specific features?|FAQ-:-General-Questions#Does-wxRuby3-support-platform-specific-features]]
+  - [[How is wxRuby3 developed?|FAQ-:-General-Questions#How-is-wxRuby3-developed]]
+  - [[How do I get wxRuby3?|FAQ-:-General-Questions#How-do-I-get-wxRuby3]]
+  - [[How do I use wxRuby3|FAQ-:-General-Questions#How-do-I-use-wxRuby3]]
+  - [[Can I help?|FAQ-:-General-Questions#Can-I-help]]
 
 
 - [[Common runtime questions|FAQ-:-Common-runtime-questions]]
