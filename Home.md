@@ -65,19 +65,3 @@ For all details concerning the various ins and outs of the wxRuby3 framework be 
 [[User Guide|User-Guide-:-Introduction]].
 
 Details concerning all available classes and methods can be found in the [Reference documentation](https://mcorino.github.io/wxRuby3). 
-
-# History
-
-wxRuby 0.6.0 was the last in a series of releases developed using a
-different approach in the early days of wxRuby. Work on this series
-stopped in early 2005, in favour of what became wxRuby 2.0. This project
-in turn stopped being supported in 2013.
-Several years of development have passed for wxWidgets and Ruby respectively,
-improving code quality, adding new classes and new language features.
-In 2022 I finally found the time and the inspiration to pick up this project
-with the idea of reviving it to build some applications I had in mind.<br>
-**wxRuby3** intends to provide Ruby interfaces for all relevant (!) wxWidget
-classes of the latest version 3.2 and beyond.
-Building on the experiences of the previous wxRuby(2) developments as well
-as the wxPython Phoenix project it is expected to provide a better and more
-maintainable solution.
