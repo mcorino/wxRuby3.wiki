@@ -6,9 +6,12 @@
   - [[How to use wxRuby3|Home#how-to-use-wxruby3]]
 - [[History|Home#history]]
 
-- [[HowTo]]
 
 - [[FAQ]]
+
+
+- [[HowTo]]
+
 
 - [[User Guide|user-guide-:-introduction]]
 
