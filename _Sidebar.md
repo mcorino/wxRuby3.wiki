@@ -7,7 +7,7 @@
 - [[History|Home#history]]
 
 
-- [[FAQ]]
+- [[FAQ|Frequently-Asked_Questions]]
 
 
 - [[HowTo]]
