@@ -80,9 +80,9 @@ persistence options with full type information maintainability.
 
 # Differences between default and enhanced configuration support
 
-The major difference is, as described above, the absence of type restrictions in the enhanced Ruby config class {Wx::Config}.
+The major difference is, as described above, the absence of type restrictions in the enhanced Ruby config class [Wx::Config](https://mcorino.github.io/wxRuby3/Wx/Config.html).
 
-Another difference is that {Wx::Config} will not automatically create missing groups or entries on reading. This will only
+Another difference is that [Wx::Config](https://mcorino.github.io/wxRuby3/Wx/Config.html) will not automatically create missing groups or entries on reading. This will only
 happen when writing configuration values.
 
 A last difference is that the default support is by default backed up by persistent storage (windows registry or file) and

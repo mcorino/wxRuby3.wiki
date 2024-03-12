@@ -51,14 +51,14 @@ like this:
 class MyPersistentObject < Wx::PersistentObject
 
   # Save the object properties.
-  # The implementation of this method should use {Wx::PersistentObject#save_value}.
+  # The implementation of this method should use Wx::PersistentObject#save_value.
   # @return [void]
   def save
     # ...
   end
 
   # Restore the object properties.
-  # The implementation of this method should use {Wx::PersistentObject#restore_value}.
+  # The implementation of this method should use Wx::PersistentObject#restore_value.
   # @return [Boolean]
   def restore
     # ...

@@ -10,7 +10,7 @@
   - [[Introduction|User-Guide-:-wxRuby-Modules#Introduction]]
   - [[Loading and Naming scopes|User-Guide-:-wxRuby-Modules#Loading-and-naming-scopes]]
   - [[The Modules|User-Guide-:-wxRuby-Modules#The-Modules]]
-  - [[The Modules|User-Guide-:-wxRuby-Modules#Feature-dependencies]]
+  - [[Feature dependencies|User-Guide-:-wxRuby-Modules#Feature-dependencies]]
 - [[wxRuby Life Cycles|User-Guide-:-wxRuby-Life-Cycles]]
   - [[Introduction|User-Guide-:-wxRuby-Life-Cycles#introduction]]
   - [[Application instance|User-Guide-:-wxRuby-Life-Cycles#application-instance]]

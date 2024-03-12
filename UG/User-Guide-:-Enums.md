@@ -61,10 +61,10 @@ or the 'wxBorder' enum which is defined in wxRuby as:
 
 ```ruby
 module Wx
-  # Border flags for {Wx::Window}.
+  # Border flags for Wx::Window.
   class Border < Wx::Enum
 
-    # This is different from {Wx::Border::BORDER_NONE} as by default the controls do have a border.
+    # This is different from Wx::Border::BORDER_NONE as by default the controls do have a border.
     # 
     BORDER_DEFAULT = Wx::Border.new(0)
 

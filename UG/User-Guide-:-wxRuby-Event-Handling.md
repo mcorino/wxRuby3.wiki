@@ -27,7 +27,7 @@ Like the event handler macros some of these methods require a single (window) id
 
 Event handler setup is typically something done during the initialization of an event handler object (like a window) but
 this is not required. As all event handlers are assigned dynamically in wxRuby you can setup (some) event handlers at a
-later moment. You could also disconnect earlier activated handlers at any time (see {Wx::EvtHandler#disconnect}).
+later moment. You could also disconnect earlier activated handlers at any time (see [Wx::EvtHandler#disconnect](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#disconnect-instance_method)).
 
 In case of some frame class `MyForm` including a menu a wxWidgets static event handling table like:
 
