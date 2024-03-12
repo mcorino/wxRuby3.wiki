@@ -7,7 +7,7 @@
 # General Questions
 
 - [What is wxRuby3?](#what-is-ruby3)
-- [[Can I use wxRuby3 for proprietary or open source projects?|#Can I use wxRuby3 for proprietary or open source projects]]
+- [Can I use wxRuby3 for proprietary or open source projects?](#Can I use wxRuby3 for proprietary or open source projects)
 - [[What is the origin of wxRuby3?|#What is the origin of wxRuby3]]
 - [[How is wxRuby3 supported?|#How is wxRuby3 supported]]
 - [[What platforms are supported by wxRuby3?|#What platforms are supported by wxRuby3]]
