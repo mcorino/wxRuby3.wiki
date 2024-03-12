@@ -139,7 +139,7 @@ end
 
 would display the following rudimentary Ruby GUI applications on Windows, MacOSX and Linux (GTK):
 
-[[assets/hello_world_combi.png]]
+[[/assets/hello_world_combi.png]]
 
 For all details concerning the various ins and outs of the wxRuby3 framework be sure to carefully read the
 [[User Guide|User-Guide-:-Introduction]].
