@@ -11,7 +11,7 @@ wxRuby3 fully supports the wxWidgets persistence framework.
 This framework provides the means to persist window (and other object) states which can than be restored when
 re-creating these objects.
 
-The persistence framework depends on the configuration framework (see [here](User-Guide-:-Configuration-support.md)).
+The persistence framework depends on the configuration framework (see [[here|User-Guide-:-Configuration-support]]).
 
 The persistence framework includes the following components:
 

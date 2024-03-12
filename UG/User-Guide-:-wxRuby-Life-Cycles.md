@@ -18,7 +18,7 @@ There are just a few, fairly specific, things to take notice of.
 # Application instance
 
 Any wxWidgets application typically creates a single application instance and the same goes for wxRuby applications.
-We already saw [here](00_starting.md) how to start a wxRuby application. Important to note is that any reference to the
+We already saw [[here|User-Guide-:-Quick-start]] how to start a wxRuby application. Important to note is that any reference to the
 (global) application instance will ever only be valid as long as the application is still active.<br>
 In essence this means the reference is valid from the moment the constructor (`#initialize`) is called to the moment
 any available `#on_exit` method has finished.
@@ -89,7 +89,7 @@ Generally speaking window lifetimes are dependent on the (toplevel) window (or i
 toplevel window this result in automatic destruction of the window and all it's child windows (controls). There are
 however exceptions to this where explicit calling of a window's `#destroy` method is required to prevent memory leaks
 (when a window is not a child window but also not a toplevel window for example or in case of dialogs; see
-[here](03_dialogs.md)). Please check out the wxWidgets documentation for more detailed information.
+[[here|User-Guide-:-Dialogs]]). Please check out the wxWidgets documentation for more detailed information.
 
 This has several consequences you need to be aware of.
 
@@ -112,7 +112,7 @@ number of these sub windows (probably each only used for limited purposes) it wo
 destroy these on a regular basis when not used (closed) possibly re-creating them as needed.
 
 Dialogs are special cases of toplevel windows which are not automatically destroyed when closed. The wxRuby library
-therefor provides special support to ease handling the destruction of these. See [here](03_dialogs.md) for more details.
+therefor provides special support to ease handling the destruction of these. See [[here|User-Guide-:-Dialogs]] for more details.
 
 # Object identities
 

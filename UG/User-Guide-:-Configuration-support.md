@@ -66,7 +66,7 @@ Because of the `Hash` based implementation and lack of (the need for) type coerc
 restrictions of the type of data stored. The only possible type restrictions to enforce may come from usage contexts:
 
 * In case of value entries shared with wxWidgets framework code (like for example entries save by the persistence
-  framework; see [here](User-Guide-:-Persistence-support.md)) value types should be restricted to those supported by the wxWidget platform
+  framework; see [[here|User-Guide-:-Persistence-support.md]]) value types should be restricted to those supported by the wxWidget platform
   specific classes and correspond to what the framework code expects.
 * In case of the need to save/restore the configuration data to/from persistent storage which imposes type restrictions these
   should be applied.

@@ -58,7 +58,7 @@ text.set_validator(Wx::IntegerValidator.new(-20, 20))
 # Event filtering
 
 All validator classes are event handlers and can have event handling routines defined (see
-[Event Handling](User-Guide-:-wxRuby-Event-Handling.md)).
+[[Event Handling|User-Guide-:-wxRuby-Event-Handling]]).
 When processing events the core implementation will allow any validator associated with a window to handle an event
 before the associated window itself thereby allowing it to filter events (see [Wx::EvtHandler#process_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#process_event-instance_method) for more
 details).

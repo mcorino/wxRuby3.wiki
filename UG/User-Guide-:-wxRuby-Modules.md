@@ -25,7 +25,7 @@ require 'wx'
 
 will load all wxRuby API modules and make all classes and constants available from the `Wx` toplevel module. This
 *global* naming scope approach does **not** extend to class or module methods (including dialog *functors*; see
-[here](03_dialogs.md) for more information).
+[[here|User-Guide-:-Dialogs]] for more information).
 
 The *new* sub-module approach however allows for loading only part(s) of the wxRuby library like:
 
