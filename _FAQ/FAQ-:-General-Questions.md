@@ -6,7 +6,7 @@
 
 # General Questions
 
-- [[What is wxRuby3?]]
+- [[#What is wxRuby3?]]
 - [[Can I use wxRuby3 for proprietary or open source projects?]]
 - [[What is the origin of wxRuby3?]]
 - [[How is wxRuby3 supported?]]
