@@ -22,3 +22,6 @@
 
 
 - [[Platform specific questions|FAQ-:-Platform-specific-questions]]
+  - [[WXMSW questions|FAQ-:-Platform-specific-questions#WXMSW-questions]]
+  - [[WXOSX questions|FAQ-:-Platform-specific-questions#WXOSX-questions]]
+  - [[WXGTK questions|FAQ-:-Platform-specific-questions#WXGTK-questions]]
