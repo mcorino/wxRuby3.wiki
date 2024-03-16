@@ -40,6 +40,19 @@ therefor not supported. If you need that level of platform specific interaction,
 
 # WXOSX Questions
 
+## Why is my wxRuby app title 'ruby' and not the app's display name I set?
+
+Apple in all it's wisdom (?) has decreed that the standard Apple Application menu (right of the Apple menu icon on the 
+menubar) should be titled with the name of (executable) app you are running without providing an (official) API with which
+to (reliably) change that at runtime. Since in case of wxRuby the executable/app is the `ruby` interpreter your wxRuby app
+will show the title **ruby** for the Application menu.
+
+To workaround this piece of Apple crap wxRuby will insert a disabled menuitem at the start of the Application menu as 
+installed for every menubar created followed by a separator. That menuitem will have the app's display name as set for 
+the [Wx::App](https://mcorino.github.io/wxRuby3/Wx/App.html#set_app_display_name-instance_method) instance as it's title. This provides some sort of (stunted I grant you) app title in the Application menu. 
+
+Can't we change that
+
 ## Where have my About and Exit menu items gone to?
 
 By default the WXOSX port forces standard About and Exit items to conform to the Apple OSX interface guidelines and moves these
