@@ -11,10 +11,10 @@ Please select a document in the sidebar from one of the following available cate
 - **Basic Guides**<br>These guides cover topics common to virtually all wxRuby applications.
 
 
-- [[Guides|HowTo-:-Guides]]
+- **Widget Guides**
 
 
-- [[Guides|HowTo-:-Guides]]
+- **Drawing Guides**
 
 For more information see the other documentation in the [INSTALL](https://github.com/mcorino/wxRuby3/blob/master/INSTALL.md) document, the [[FAQ|Frequently-Asked-Questions]] documents, the
 [[User Guide|user-guide-:-introduction]] and/or the [Reference](https://mcorino.github.io/wxRuby3) documentation. 
