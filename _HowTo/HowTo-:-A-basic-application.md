@@ -118,15 +118,15 @@ class MyFrame < Wx::Frame
     file_menu = Wx::Menu.new
     file_menu.append(ID::Hello, "&Hello...\tCtrl-H",
                      'Help string shown in status bar for this menu item')
-    file_menu.append_seperator
+    file_menu.append_separator
     file_menu.append(Wx::ID_EXIT)
     
     help_menu = Wx::Menu.new
     help_menu.append(Wx::ID_ABOUT)
     
     menu_bar = Wx::MenuBar.new
-    menu_bar.append(file_menu)
-    menu_bar.append(help_menu)
+    menu_bar.append(file_menu, '&File')
+    menu_bar.append(help_menu, '&Help')
     
     self.menu_bar = menu_bar
     
@@ -166,7 +166,7 @@ implementations:
                    'About Hello World', Wx::OK | Wx::ICON_INFORMATION)
   end
   
-  def on_help
+  def on_hello
     Wx.log_message('Hello world from wxWidgets!')
   end
 
@@ -181,7 +181,7 @@ the application will quit.
 information about the program.
 
 The implementation of a custom menu command handler may perform whatever task your program needs to do, in this case 
-it simply shows an example message.
+it simply shows an appropriate message.
 
 > **NOTE**
 > In case of (very) simple event handlers as with :on_exit and :on_about it can be convenient to use Ruby blocks instead
@@ -231,15 +231,15 @@ class MyFrame < Wx::Frame
     file_menu = Wx::Menu.new
     file_menu.append(ID::Hello, "&Hello...\tCtrl-H",
                      'Help string shown in status bar for this menu item')
-    file_menu.append_seperator
+    file_menu.append_separator
     file_menu.append(Wx::ID_EXIT)
 
     help_menu = Wx::Menu.new
     help_menu.append(Wx::ID_ABOUT)
 
     menu_bar = Wx::MenuBar.new
-    menu_bar.append(file_menu)
-    menu_bar.append(help_menu)
+    menu_bar.append(file_menu, '&File')
+    menu_bar.append(help_menu, '&Help')
 
     self.menu_bar = menu_bar
 
@@ -261,7 +261,7 @@ class MyFrame < Wx::Frame
                    'About Hello World', Wx::OK | Wx::ICON_INFORMATION)
   end
 
-  def on_help
+  def on_hello
     Wx.log_message('Hello world from wxWidgets!')
   end
 
