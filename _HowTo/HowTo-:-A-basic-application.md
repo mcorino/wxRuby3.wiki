@@ -29,7 +29,7 @@ information).
 Next would be the application code and a main entry point. With wxRuby (as with wxWidgets) the entry
 point is mostly just a simple call to start the applications event loop (as we're talking about event
 based GUI applications here).
-In wxRuby the Wx::App class provides some typically Ruby-style magic to make this as easy as possible.
+In wxRuby the [Wx::App](https://mcorino.github.io/wxRuby3/Wx/App.html) class provides some typically Ruby-style magic to make this as easy as possible.
 
 Using this the simplest Hello World application could be:
 
@@ -38,10 +38,10 @@ require 'wx'
 Wx::App.run { puts 'Hello world!' }
 ```
 
-As you can see there is no obligation to create an instance of the Wx::App class in wxRuby for
-(admittedly extremely) simple applications. Calling the #run class method with a block will suffice.<br>
-The class method will create an instance of the generic Wx::App class under the hood and use the
-provided block as the #on_init callback. As the code inside the block returns a false-type value (#puts
+As you can see there is no obligation to create an instance of the [Wx::App](https://mcorino.github.io/wxRuby3/Wx/App.html) class in wxRuby for
+(admittedly extremely) simple applications. Calling the [Wx::App.run](https://mcorino.github.io/wxRuby3/Wx/App.html#run-class_method) class method with a block will suffice.<br>
+The class method will create an instance of the generic [Wx::App](https://mcorino.github.io/wxRuby3/Wx/App.html) class under the hood and use the
+provided block as the `#on_init` callback. As the code inside the block returns a false-type value (#puts
 returns `nil`) the application will terminate immediately after writing "Hello world!" to standard
 output (actually not even starting the event loop at all).
 
@@ -49,8 +49,8 @@ output (actually not even starting the event loop at all).
 
 For more complex applications the approach demonstrated above will quickly become insufficient. So for practically
 all real-world applications creating a specialized derived App class is the better option.
-This provides the possibility (as with all Ruby classes) to override the constructor (#initialize) for
-custom initialization, attribute definitions and create customized #on_init and/or #on_exit methods like
+This provides the possibility (as with all Ruby classes) to override the constructor ([Wx::App#initialize](https://mcorino.github.io/wxRuby3/Wx/App.html#initialize-instance_method)) for
+custom initialization, attribute definitions and create customized `#on_init` and/or `#on_exit` methods like
 this:
 
 ```ruby
@@ -73,34 +73,34 @@ class MyApp < Wx::App
 end
 ```
 
-When creating #on_init/#on_exit methods it is important to understand that those would not be overrides (as is the case
-with wxWidgets itself). The base Wx::App class actually does not define these methods so it's also not needed (even not possible)
+When creating `#on_init`/`#on_exit` methods it is important to understand that those would not be overrides (as is the case
+with wxWidgets itself). The base [Wx::App](https://mcorino.github.io/wxRuby3/Wx/App.html) class actually does not define these methods so it's also not needed (even not possible)
 to call `super` in the implementation. The wxRuby application class implementation will call the wxWidget OnInit base implementation
 itself and after successful completion check for the existence of an #on_init method (which could also be 'automagicallly'
 created from a block passed to #run) and call that if available or terminate the application if not. The
-exit sequence of executions are similar but reversed (first a possible #on_exit method and than the wxWidgets base OnExit).
+exit sequence of executions are similar but reversed (first a possible `#on_exit` method and than the wxWidgets base OnExit).
 
 What remains though is that for a derived application class it is still not necessary to explicitly create a class instance.
-Simply calling the #run class method will suffice.
+Simply calling the [Wx::App.run](https://mcorino.github.io/wxRuby3/Wx/App.html#run-class_method) class method will suffice.
 
 ```ruby
 MyApp.run
 ```
 
 The current application instance (as long as the application is active) can always be retrieved by
-calling `Wx.get_app` (note that during the #initialize call this will still return `nil` but at that point you can 
+calling [Wx.get_app](https://mcorino.github.io/wxRuby3/Wx.html#get_app-class_method) (note that during the #initialize call this will still return `nil` but at that point you can 
 reference `self`).
 
 ## Application main window
 
-Many applications start with a main window derived from the Wx::Frame class and provide it with a menu and a status
+Many applications start with a main window derived from the [Wx::Frame](https://mcorino.github.io/wxRuby3/Wx/Frame.html) class and provide it with a menu and a status
 bar in its constructor. Connecting event handlers to respond to events like mouse clicks, menu and/or widget messages
 usually also happens at construction time.
 
 In order to be able to respond to a menu message menu items must be given a unique identifier which is usually defined 
 as a constant.<br>
 Identifiers for common menu items like 'About' or 'Exit' do not (normally) need to be defined as wxRuby defines a set
-of stock identifiers for items like that (like Wx::ID_ABOUT and Wx::ID_EXIT). Using these is usually preferable as these 
+of stock identifiers for items like that (like [Wx::ID_ABOUT](https://mcorino.github.io/wxRuby3/Wx/StandardID.html#ID_ABOUT-constant) and [Wx::ID_EXIT](https://mcorino.github.io/wxRuby3/Wx/StandardID.html#ID_EXIT-constant)). Using these is usually preferable as these 
 can be processed in platform specific ways.
 
 Our example class would look like this than:
@@ -142,7 +142,7 @@ class MyFrame < Wx::Frame
   # ... continued below ...
 ```
 
-Notice that we don't need to specify the labels for the standard menu items Wx::ID_ABOUT and Wx::ID_EXIT — they will be 
+Notice that we don't need to specify the labels for the standard menu items [Wx::ID_ABOUT](https://mcorino.github.io/wxRuby3/Wx/StandardID.html#ID_ABOUT-constant) and [Wx::ID_EXIT](https://mcorino.github.io/wxRuby3/Wx/StandardID.html#ID_EXIT-constant) — they will be 
 given standard labels and standard accelerators correct for the current platform, making our program behaviour more 
 native. For this reason, you should prefer reusing the stock identifiers where possible.
 
@@ -173,7 +173,7 @@ implementations:
 end # class MyFrame
 ```
 
-`MyFrame#on_exit` closes the main window by calling `Wx::Window#close`. The parameter true indicates that other windows 
+`MyFrame#on_exit` closes the main window by calling [Wx::Window#close](https://mcorino.github.io/wxRuby3/Wx/Window.html#close-instance_method). The parameter true indicates that other windows 
 have no veto power such as after asking "Do you really want to close?". If there is no other main window left, 
 the application will quit.
 
