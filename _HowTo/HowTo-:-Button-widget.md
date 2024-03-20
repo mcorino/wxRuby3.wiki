@@ -6,7 +6,7 @@
 
 # wxRuby Button Widget
 
-This wxRuby guide demonstrates how to use the [Wx::Button]() widget with it’s various styles, features and functions. A 
+This wxRuby guide demonstrates how to use the [Wx::Button](https://mcorino.github.io/wxRuby3/Wx/Button.html) widget with it’s various styles, features and functions. A 
 complete list of options will be included here together with code examples for your convenience.
 
 ## wxRuby Button syntax
@@ -20,12 +20,12 @@ myButton = Wx::Button.new(parent, id, label, pos, size, style, validator)
 Parameter descriptions:
 
 - **parent** : Wx::Window<br>the parent window (widget) such as a Wx::Panel.
-- **id** : Integer<br>Optional button ID. Default value is Wx::ID_ANY, which gives it the next available ID.
+- **id** : Integer<br>Optional button ID. Default value is `Wx::ID_ANY`, which gives it the next available ID.
 - **label** : String<br>Optional text which appears on the button. Empty by default.
-- **pos** : Array(Integer,Integer) or Wx::Point<br>Optional coordinates for the position of the topleft corner of the button. Default is Wx::DEFAULT_POSITION.
-- **size** : Array(Integer,Integer) or Wx::Size<br>Optional dimensions of the button. Default is Wx::DEFAULT_SIZE.
+- **pos** : Array(Integer,Integer) or [Wx::Point](https://mcorino.github.io/wxRuby3/Wx/Point.html)<br>Optional coordinates for the position of the topleft corner of the button. Default is `Wx::DEFAULT_POSITION`.
+- **size** : Array(Integer,Integer) or [Wx::Size](https://mcorino.github.io/wxRuby3/Wx/Size.html)<br>Optional dimensions of the button. Default is `Wx::DEFAULT_SIZE`.
 - **style** : Integer<br>Optional styling mask for the button (such as alignment). Default is 0. 
-- **validator** : Wx::Validator<br>Optional Window validator. Default is nil.
+- **validator** : [Wx::Validator](https://mcorino.github.io/wxRuby3/Wx/Validator.html)<br>Optional Window validator. Default is nil.
 
 > **Note**: As with all windows keyword constructor alternatives for all arguments but the 'parent' argument are available. See [[here|User-Guide-:-wxRuby-Extensions#keyword-constructors]] for more information. 
 
@@ -77,7 +77,7 @@ A few interesting things to note:
 1. the `id` argument is not specified (this will cause it to use it’s default value)
 1. the `size` argument specifies to create a button 100 pixels wide, and 30 pixels tall.
 1. the `pos` argument specifies to place the button at coordinates [x=50, y=50] of the window. This coordinate will be the topleft corner of the button.
-1. the named event connector for buttons, `evt_button`, is used to connect the `close_window` method we defined. (This makes sure that whenever the Wx::EVT_BUTTON event is detected to call the specified handler method).
+1. the named event connector for buttons, [Wx::EvtHandler#evt_button](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#evt_button-instance_method), is used to connect the `close_window` method we defined. (This makes sure that whenever the `Wx::EVT_BUTTON` event is detected to call the specified handler method).
 
 Output of the above code:
 
@@ -85,7 +85,7 @@ Output of the above code:
 
 ## Displaying Images on Button widget
 
-The Button widget comes with a built in feature that allows you to set a Wx::Bitmap image for the button, effectively making 
+The Button widget comes with a built in feature that allows you to set a [Wx::Bitmap](https://mcorino.github.io/wxRuby3/Wx/Bitmap.html) image for the button, effectively making 
 it an image Button.
 
 First we need to create a Bitmap object using the filepath to a valid image.
@@ -94,8 +94,8 @@ First we need to create a Bitmap object using the filepath to a valid image.
 close_icon = Wx::Bitmap.new("delete.xpm")
 ```
 
-Next we just need to use the Wx::Button#set_bitmap method, which takes the Wx::Bitmap that we created earlier as an 
-argument.
+Next we just need to use the [Wx::Button#set_bitmap](https://mcorino.github.io/wxRuby3/Wx/Button.html#set_bitmap-instace_method) method, 
+which takes the [Wx::Bitmap](https://mcorino.github.io/wxRuby3/Wx/Bitmap.html) that we created earlier as an argument.
 
 ```ruby
 close_btn = Wx::Button.new(panel, pos: [50,50], label: 'Close')
