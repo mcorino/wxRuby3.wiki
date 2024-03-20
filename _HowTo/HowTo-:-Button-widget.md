@@ -27,7 +27,7 @@ Parameter descriptions:
 - **style** : Integer<br>Optional styling mask for the button (such as alignment). Default is 0. 
 - **validator** : [Wx::Validator](https://mcorino.github.io/wxRuby3/Wx/Validator.html)<br>Optional Window validator. Default is nil.
 
-> **Note**: As with all windows keyword constructor alternatives for all arguments but the 'parent' argument are available. See [[here|User-Guide-:-wxRuby-Extensions#keyword-constructors]] for more information. 
+> **Note**: As with all windows, keyword constructor alternatives for all arguments but the 'parent' argument are available. See [[here|User-Guide-:-wxRuby-Extensions#keyword-constructors]] for more information. 
 
 ## Button Styles
 
