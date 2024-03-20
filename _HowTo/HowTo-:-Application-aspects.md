@@ -66,5 +66,5 @@ use either one of the named event connector methods (like [Wx::EvtHandler#evt_me
 [Wx::EvtHandler#evt_button](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#evt_button-instance_method) etc.) or 
 [Wx::EvtHandler#connect](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#connect-instance_method) to specify the handler for an 
 event of the given time. Event handlers receive the object describing the event, such as [Wx::KeyEvent](https://mcorino.github.io/wxRuby3/Wx/KeyEvent.html) 
-or [Wx::MouseEvent](https://mcorino.github.io/wxRuby3/Wx/MouseEvt.html), 
+or [Wx::MouseEvent](https://mcorino.github.io/wxRuby3/Wx/MouseEvent.html), 
 and perform whichever action corresponds to it. See [[events handling overview|User-Guide-:-wxRuby-Event-Handling]] for much more information about this subject.
