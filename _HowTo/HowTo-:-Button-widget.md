@@ -81,7 +81,7 @@ A few interesting things to note:
 
 Output of the above code:
 
-![screenshot1](/assets/howto-button-widget-1.png)
+![screenshot1](assets/howto-button-widget-1.png)
 
 ## Displaying Images on Button widget
 
@@ -130,10 +130,10 @@ end
 Wx::App.run { MyFrame.new('wxRuby Button Guide').show }
 ```
 
-> **Note**: To run this example you will need the icon file too. Download that [here](/assets/delete.xpm)
+> **Note**: To run this example you will need the icon file too. Download that [here](assets/delete.xpm)
 
 Output:
 
-![screenshot2](/assets/howto-button-widget-2.png)
+![screenshot2](assets/howto-button-widget-2.png)
 
 This marks the end of the wxRuby Button widget guide.  
