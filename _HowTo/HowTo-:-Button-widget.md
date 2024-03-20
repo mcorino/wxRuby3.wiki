@@ -27,7 +27,7 @@ Parameter descriptions:
 - **style** : Integer<br>Optional styling mask for the button (such as alignment). Default is 0. 
 - **validator** : Wx::Validator<br>Optional Window validator. Default is nil.
 
-> **Note**: As with all windows keyword constructor alternatives for all arguments but the 'parent' argument are available. See [[here|User-Guide-:-wxRuby-Extentions#keyword-constructors]] for more information. 
+> **Note**: As with all windows keyword constructor alternatives for all arguments but the 'parent' argument are available. See [here](User-Guide-:-wxRuby-Extensions.md#keyword-constructors) for more information. 
 
 ## Button Styles
 
@@ -81,7 +81,7 @@ A few interesting things to note:
 
 Output of the above code:
 
-![screenshot1](../assets/howto-button-widget-1.png)
+![screenshot1](/assets/howto-button-widget-1.png)
 
 ## Displaying Images on Button widget
 
@@ -130,10 +130,10 @@ end
 Wx::App.run { MyFrame.new('wxRuby Button Guide').show }
 ```
 
-> **Note**: To run this example you will need the icon file too. Download that [here](../assets/delete.xpm)
+> **Note**: To run this example you will need the icon file too. Download that [here](/assets/delete.xpm)
 
 Output:
 
-![screenshot2](../assets/howto-button-widget-2.png)
+![screenshot2](/assets/howto-button-widget-2.png)
 
 This marks the end of the wxRuby Button widget guide.  
