@@ -14,8 +14,7 @@ Instead wxRuby offers a dynamic solution that is just as easy to use and even of
 # Event handlers
 
 Instead of the `EVT_XXX` event handler declaration macros used in wxWidgets wxRuby provides similarly named event handler
-definition methods for each of the known event declarations which are inherited by **all** classes derived from {Wx::
-EvtHandler}
+definition methods for each of the known event declarations which are inherited by **all** classes derived from [Wx::EvtHandler](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html)
 (which includes all window classes, the [Wx::App](https://mcorino.github.io/wxRuby3/Wx/App.html) class and [Wx::Timer](https://mcorino.github.io/wxRuby3/Wx/Timer.html) as well as various other classes).<br>
 
 Naming is (mostly) identical but rubified. So `EVT_MENU` becomes `evt_menu`, `EVT_IDLE` becomes `evt_idle`, `EVT_UPDATE_UI`
