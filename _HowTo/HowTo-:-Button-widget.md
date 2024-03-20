@@ -6,7 +6,7 @@
 
 # wxRuby Button Widget
 
-This wxRuby guide demonstrates how to use the Wx::Button widget with it’s various styles, features and functions. A 
+This wxRuby guide demonstrates how to use the [Wx::Button]() widget with it’s various styles, features and functions. A 
 complete list of options will be included here together with code examples for your convenience.
 
 ## wxRuby Button syntax
@@ -27,7 +27,7 @@ Parameter descriptions:
 - **style** : Integer<br>Optional styling mask for the button (such as alignment). Default is 0. 
 - **validator** : Wx::Validator<br>Optional Window validator. Default is nil.
 
-> **Note**: As with all windows keyword constructor alternatives for all arguments but the 'parent' argument are available. See [here](User-Guide-:-wxRuby-Extensions.md#keyword-constructors) for more information. 
+> **Note**: As with all windows keyword constructor alternatives for all arguments but the 'parent' argument are available. See [[here|User-Guide-:-wxRuby-Extensions#keyword-constructors]] for more information. 
 
 ## Button Styles
 
