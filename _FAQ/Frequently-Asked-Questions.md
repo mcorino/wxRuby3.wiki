@@ -1,6 +1,6 @@
 
 <img align="center" src="assets/logo-header.png">
- &nbsp;&nbsp;&nbsp;&nbsp; [[About|Home]] &nbsp;&nbsp;&nbsp;&nbsp; [[HowTo]] &nbsp;&nbsp;&nbsp;&nbsp; [[User Guide|user-guide-:-introduction]] &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://mcorino.github.io/wxRuby3">Reference documentation<a/>
+ &nbsp;&nbsp;&nbsp;&nbsp; [[About|Home]] &nbsp;&nbsp;&nbsp;&nbsp; [[HowTo]] &nbsp;&nbsp;&nbsp;&nbsp; [[User Guide|User-Guide]] &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://mcorino.github.io/wxRuby3">Reference documentation<a/>
 
 ***
 
@@ -13,4 +13,4 @@ Please select one of the following available sections:
 - [[Platform specific questions|FAQ-:-Platform-specific-questions]]
 
 For more information see the other documentation in the [INSTALL](https://github.com/mcorino/wxRuby3/blob/master/INSTALL.md) document, the [[HowTo]] documents, the
-[[User Guide|user-guide-:-introduction]] and/or the [Reference](https://mcorino.github.io/wxRuby3) documentation. 
+[[User Guide|User-Guide]] and/or the [Reference](https://mcorino.github.io/wxRuby3) documentation. 

@@ -12,7 +12,7 @@
 - [[HowTo]]
 
 
-- [[User Guide|user-guide-:-introduction]]
+- [[User Guide|User-Guide]]
 
 
 - [Reference documentation](https://mcorino.github.io/wxRuby3)
