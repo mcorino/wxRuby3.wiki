@@ -8,9 +8,23 @@
   - **Widget Guides**
     - [[Frame with panel|HowTo-:-Frame-with-panel]] 
     - [[Button widget|HowTo-:-Button-widget]]
+    - [[StaticText widget|HowTo-:-StaticText-widget]]
+    - [[TextCtrl widget|HowTo-:-TextCtrl-widget]]
+    - [[RadioButton widget|HowTo-:-RadioButton-widget]]
+    - [[RadioBox widget|HowTo-:-RadioBox-widget]]
+    - [[CheckBox widget|HowTo-:-CheckBox-widget]]
+    - [[ComboBox widget|HowTo-:-ComboBox-widget]]
+    - [[ToggleButton widget|HowTo-:-ToggleButton-widget]]
+    - [[StaticLine widget|HowTo-:-StaticLine-widget]]
+    - [[StaticBox widget|HowTo-:-StaticBox-widget]]
+    - [[BitmapButton widget|HowTo-:-BitmapButton-widget]]
+    - [[StatusBar widget|HowTo-:-StatusBar-widget]]
+    - [[MenuBar widget and menus|HowTo-:-MenuBar-widget-and-menus]]
+    - [[ToolBar widget|HowTo-:-ToolBar-widget]]
+    - [[Layout widgets with Sizers|HowTo-:-Layout-widgets-with_Sizers]]
 
   - **Drawing Guides**
     - todo
 
   - **Event Guides**
-      - todo
+    - todo
