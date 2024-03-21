@@ -104,7 +104,7 @@ frame = Wx::Frame.new(nil, title: 'Example', style: Wx::MINIMIZE | Wx::CLOSE_BOX
 
 ## Wx::Frame Methods
 
-The following table shows a list of often used methods of Frame widgets.
+The following table shows a list of often used methods of (frame) windows.
 
 | Method                                                                                | Description                                       |
 |---------------------------------------------------------------------------------------|---------------------------------------------------|
