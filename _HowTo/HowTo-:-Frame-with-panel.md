@@ -83,6 +83,9 @@ yourself).
 | Wx::FRAME_FLOAT_ON_PARENT | The frame will always be on top of its parent (unlike `Wx::STAY_ON_TOP`). A frame created with this style must have a non-null parent.                                                                                                                                                                                                                                                     |
 | Wx::FRAME_SHAPED          | Windows with this style are allowed to have their shape changed with the [#set_shape](https://mcorino.github.io/wxRuby3/Wx/NonOwnedWindow.html#set_shape-instance_method) method.                                                                                                                                                                                                          |
 
+On top of these frame specific styles the common [Wx::Window styles](https://mcorino.github.io/wxRuby3/Wx/Window.html#label-Styles) 
+can also be used (make sure to carefully read the documentation before using these).
+
 ## Using Window Styles in wxRuby
 
 The following code snippet shows how to use a window style on a [Wx::Frame](https://mcorino.github.io/wxRuby3/Wx/Frame.html) in wxRuby.
