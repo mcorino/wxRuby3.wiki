@@ -10,7 +10,7 @@ Welcome to the wxRuby3 User Guide.
 
 This guide has the following section:
 
-- [[User Guide|User-Guide-:-Introduction]]
+- [[Introduction|User-Guide-:-Introduction]]
 - [[Quick start|User-Guide-:-Quick-start]]
 - [[wxRuby Modules|User-Guide-:-wxRuby-Modules]]
 - [[wxRuby Life Cycles|User-Guide-:-wxRuby-Life-Cycles]]

@@ -2,9 +2,7 @@
 - [[User Guide|User-Guide]]
 
 
-  - [[User Guide|User-Guide-:-Introduction]]
-    - [[Introduction|User-Guide-:-Introduction#Introduction]]
-    - [[What is wxRuby3?|User-Guide-:-Introduction#What-is-wxruby3]]
+  - [[Introduction|User-Guide-:-Introduction]]
   - [[Quick start|User-Guide-:-Quick-start]]
     - [[Basics|User-Guide-:-Quick-start#Basics]]
     - [[The application class|User-Guide-:-Quick-start#The-application-class]]
