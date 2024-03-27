@@ -25,6 +25,10 @@
 
   - **Drawing Guides**
     - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
+    - [[Drawing on a Scrolling Canvas|HowTo-:-Drawing-on-a-Scrolling-Canvas]]
+    - [[Creating a custom drawn widget|HowTo-:-Creating-a-custom-drawn-widget]]
+    - [[Creating an oddly shaped widget|HowTo-:-Creating-an-oddly-shaped-widget]]
 
   - **Event Guides**
-    - todo
+    - [[Events and threading|HowTo-:-Events-and-threading]]
+    - [[Asynchronous processing|HowTo-:-Asynchronous-processing]]
