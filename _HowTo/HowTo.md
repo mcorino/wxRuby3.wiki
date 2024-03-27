@@ -19,5 +19,8 @@ Please select a document in the sidebar from one of the following available cate
 
 - **Event Guides**<br>These guides cover using/handling events, asynchronous processing and threading.
 
+Many of these guides have been modelled after the [wxPython tutorials](https://coderslegacy.com/wxpython-tutorial/) but
+adapted, rewritten, extended and updated for wxRuby3.
+
 For more information see the other documentation in the [INSTALL](https://github.com/mcorino/wxRuby3/blob/master/INSTALL.md) document, the [[FAQ|Frequently-Asked-Questions]] documents, the
 [[User Guide|User-Guide]] and/or the [Reference](https://mcorino.github.io/wxRuby3) documentation. 
