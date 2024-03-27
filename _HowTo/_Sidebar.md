@@ -24,7 +24,7 @@
     - [[Layout widgets with Sizers|HowTo-:-Layout-widgets-with_Sizers]]
 
   - **Drawing Guides**
-    - todo
+    - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
 
   - **Event Guides**
     - todo
