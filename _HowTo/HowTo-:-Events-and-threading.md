@@ -152,4 +152,4 @@ Using this method the example above could be written as follows:
 end
 ```
 
-For a complete example regarding wxRuby threading see the `threaded` example distributed with wxRuby3.
+For a complete example regarding wxRuby threading see the [threaded](https://github.com/mcorino/wxRuby3/blob/master/samples/event/threaded.rb) example distributed with wxRuby3.
