@@ -14,18 +14,19 @@ complete list of options will be included here together with code examples for y
 The syntax for creating a Button widget in wxRuby is as follows:
 
 ```ruby
-myButton = Wx::Button.new(parent, id, label, pos, size, style, validator)
+myButton = Wx::Button.new(parent, id, label, pos, size, style, validator, name)
 ```
 
 Parameter descriptions:
 
 - **parent** : Wx::Window<br>the parent window (widget) such as a Wx::Panel.
-- **id** : Integer<br>Optional button ID. Default value is `Wx::ID_ANY`, which gives it the next available ID.
+- **id** : Integer<br>Button ID. `Wx::ID_ANY` indicates a default value.
 - **label** : String<br>Optional text which appears on the button. Empty by default.
 - **pos** : Array(Integer,Integer) or [Wx::Point](https://mcorino.github.io/wxRuby3/Wx/Point.html)<br>Optional coordinates for the position of the topleft corner of the button. Default is `Wx::DEFAULT_POSITION`.
 - **size** : Array(Integer,Integer) or [Wx::Size](https://mcorino.github.io/wxRuby3/Wx/Size.html)<br>Optional dimensions of the button. Default is `Wx::DEFAULT_SIZE`.
 - **style** : Integer<br>Optional styling mask for the button (such as alignment). Default is 0. 
 - **validator** : [Wx::Validator](https://mcorino.github.io/wxRuby3/Wx/Validator.html)<br>Optional Window validator. Default is nil.
+- **name** : String<br>Optional window name. Default is Wx::BUTTON_NAME_STR.
 
 > **Note**: As with all windows, keyword constructor alternatives for all arguments but the 'parent' argument are available. See [[here|User-Guide-:-wxRuby-Extensions#keyword-constructors]] for more information. 
 
