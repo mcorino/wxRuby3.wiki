@@ -31,4 +31,5 @@
 
   - **Event Guides**
     - [[Events and threading|HowTo-:-Events-and-threading]]
-    - [[Asynchronous processing|HowTo-:-Asynchronous-processing]]
+    - [[Custom events|HowTo-:-Custom-events]]
+    - [[Catching (key) events globally|HowTo-:-Catching-key-events-globally]]
