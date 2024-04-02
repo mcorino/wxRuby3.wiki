@@ -21,7 +21,7 @@
     - [[StatusBar widget|HowTo-:-StatusBar-widget]]
     - [[MenuBar widget and menus|HowTo-:-MenuBar-widget-and-menus]]
     - [[ToolBar widget|HowTo-:-ToolBar-widget]]
-    - [[Layout widgets with Sizers|HowTo-:-Layout-widgets-with_Sizers]]
+    - [[Layout widgets with Sizers|HowTo-:-Layout-widgets-with-Sizers]]
 
   - **Drawing Guides**
     - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
