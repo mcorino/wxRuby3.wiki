@@ -4,6 +4,6 @@
 
 ***
 
-# Catching key events globally
+# Catching (key) events globally
 
 TODO
