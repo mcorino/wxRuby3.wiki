@@ -14,6 +14,7 @@
     - [[How do I get wxRuby3?|FAQ-:-General-Questions#How-do-I-get-wxRuby3]]
     - [[How do I use wxRuby3|FAQ-:-General-Questions#How-do-I-use-wxRuby3]]
     - [[Can I help?|FAQ-:-General-Questions#Can-I-help]]
+    - [[Is there another, more declarative way, for writing wxRuby3 desktop GUI applications?|FAQ-:-General-Questions#Is-there-another-more-declarative-way-for-writing-wxRuby3-desktop-GUI-applications]]
 
 
   - [[Common runtime questions|FAQ-:-Common-runtime-questions]]
