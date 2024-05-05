@@ -54,10 +54,12 @@ You can have multiple keyword arguments:
 
 As with position and size, you usually don't want to deal with
 assigning unique ids to every widget and frame you create - it's a C++
-hangover that often seems clunky in Ruby. The **Event Connectors**
+hangover that often seems clunky in Ruby. The [**Event Handling**](User-Guide-:-wxRuby-Event-Handling.md)
 extension allows you to set up event handling without having to use
 ids, and if no `:id` argument is supplied to a constructor, the default
-(-1) will be passed.
+(-1) will be passed. This will allocate a unique ID for the window 
+automatically (all such automatically-assigned IDs are negative and so 
+will not conflict with any user-defined IDs as long as they are positive).
 
 There are occasions when a specific ID does need to be used - for
 example, to tell WxWidgets that a button is a 'stock' item, so that it
