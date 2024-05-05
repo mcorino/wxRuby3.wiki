@@ -133,7 +133,7 @@ The output of the above code:
 In this example we are using the Wx::TE_PASSWORD style, which is used for fields where you want to take password or other 
 sensitive data from the user.
 
-We are also using the Wx::EVT_TEXT event, which automatically calls the on_press function whenever the text within widget 
+We also connect a handler for the Wx::EVT_TEXT event, which automatically calls the on_press function whenever the text within widget 
 is changed.
 
 ```ruby
