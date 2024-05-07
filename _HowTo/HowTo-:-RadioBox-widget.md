@@ -66,7 +66,7 @@ In this example code, we setup a RadioBox which contains 4 RadioButtons.
 The first thing we do is define a list of values which will act as the labels for the RadioButtons. We have defined 
 4 labels in the array values. We will then pass this array into the Wx::RadioBox constructor (choices parameter).
 
-Next we make the RadioBox widget and connect it to the Wx::EVT_RADIOBOX event and the function we made, `radio_box_event`. 
+Next we make the RadioBox widget and connect it to the Wx::EVT_RADIOBOX event and the method we made, `radio_box_event`. 
 This function uses `get_string_selection` on the RadioBox, which returns the label of the currently selected RadioButton.
 
 ```ruby
