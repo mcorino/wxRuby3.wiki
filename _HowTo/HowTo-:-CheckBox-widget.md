@@ -14,7 +14,7 @@ complete list of options will be included here together with code examples for y
 The syntax for creating a CheckBox widget in wxRuby is as follows:
 
 ```ruby
-rb = Wx::CheckBox.new(parent, id, label, pos, size, choices, major_dimension, style, validator, name)
+rb = Wx::CheckBox.new(parent, id, label, pos, size, style, validator, name)
 ```
 
 Parameter descriptions:
