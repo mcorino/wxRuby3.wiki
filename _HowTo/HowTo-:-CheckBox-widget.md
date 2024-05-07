@@ -111,7 +111,7 @@ is used with these values:
 
 In the below example, we initialize the CheckBox to the intermediate state by using the 
 [set3state_value(state)](https://mcorino.github.io/wxRuby3/Wx/CheckBox.html#set3state_value-instance_method) method, and 
-in the `check_box_event` method, print out the integer value of the enumerator corresponding to the current state.
+in the `check_box_event` method, print out the enumerator value corresponding to the current state.
 
 ```ruby
 require 'wx'
