@@ -28,7 +28,7 @@ Parameter descriptions:
 - **choices** : Array\<String><br>A list of strings containing the labels for the RadioButtons. Under default circumstances, the number of strings will correspond to the number of RadioButtons created.
 - **major_dimension** : Integer<br>Specifies the maximum number of rows (if style contains Wx::RA_SPECIFY_ROWS) or columns (if style contains Wx::RA_SPECIFY_COLS) for a two-dimensional radiobox. The default value of 0 means to use the number of items, i.e. `choices.size`.
 - **validator** : [Wx::Validator](https://mcorino.github.io/wxRuby3/Wx/Validator.html)<br>Optional Window validator. Default is nil.
-- **name** : String<br>Optional window name. Default is Wx::RADIO_BUTTON_NAME_STR.
+- **name** : String<br>Optional window name. Default is Wx::RADIO_BOX_NAME_STR.
 
 > **Note**: As with all windows, keyword constructor alternatives for all arguments but the 'parent' argument are available. See [[here|User-Guide-:-wxRuby-Extensions#keyword-constructors]] for more information.
 
