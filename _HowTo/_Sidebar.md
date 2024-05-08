@@ -7,6 +7,7 @@
 
   - **Widget Guides**
     - [[Frame with panel|HowTo-:-Frame-with-panel]] 
+    - [[Widgets|HowTo-:-Widgets]]
     - [[Button widget|HowTo-:-Button-widget]]
     - [[StaticText widget|HowTo-:-StaticText-widget]]
     - [[TextCtrl widget|HowTo-:-TextCtrl-widget]]
