@@ -36,10 +36,10 @@ Available styles for the Button widget:
 
 | Button Style      | Description                                                                                |
 |-------------------|--------------------------------------------------------------------------------------------|
-| Wx::BU_LEFT       | Aligns the Label to the Left                                                               |
-| Wx::BU_TOP        | Aligns the Label to the Top                                                                |
-| Wx::BU_RIGHT      | Aligns the BitMap Label to the Left                                                        |
-| Wx::BU_BOTTOM     | Aligns the Label to the Bottom                                                             |
+| Wx::BU_LEFT       | Aligns the Label to the left. WXMSW and WxGTK only.                                        |
+| Wx::BU_TOP        | Aligns the Label to the top. WXMSW and WxGTK only.                                         |
+| Wx::BU_RIGHT      | Aligns the Label to the right. WXMSW and WxGTK only.                                       |
+| Wx::BU_BOTTOM     | Aligns the Label to the bottom. WXMSW and WxGTK only.                                      |
 | Wx::BU_EXACTFIT   | Overrides the Default settings, and ensures button is just big enough to fit the contents. |
 | Wx::BU_NOTEXT     | Disables the display of the text label in the button even if it has one.                   |
 | Wx::BORDER_NONE   | Creates a button without border.                                                           |
@@ -131,7 +131,7 @@ end
 Wx::App.run { MyFrame.new('wxRuby Button Guide').show }
 ```
 
-> **Note**: To run this example you will need the icon file too. Download that [here](assets/delete.xpm)
+> **Note**: To run this example you will need the icon file too. Download that [here](assets/delete.xpm).
 
 Output:
 
