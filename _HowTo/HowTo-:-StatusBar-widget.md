@@ -43,11 +43,12 @@ Available styles for the StatusBar widget:
 
 A list of useful methods which can be used on the StatusBar widget.
 
-| Method                                                                                                          | Description                                                                                  |
-|-----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
-| [get_status_text(i)](https://mcorino.github.io/wxRuby3/Wx/StatusBar.html#get_status_text-instance_method)       | Gets the status text for the i-th field currently being display on the StatusBar.            |
-| [set_status_text(text, i)](https://mcorino.github.io/wxRuby3/Wx/StatusBar.html#set_status_text-instance_method) | Sets the status text for the i-th field to be displayed on the StatusBar.                    |
-| [set_min_height(height)](https://mcorino.github.io/wxRuby3/Wx/StatusBar.html#set_min_height-instance_method)    | Sets the minimal possible height for the status bar. (actual size may vary due to font size) |
+| Method                                                                                                                   | Description                                                                                                              |
+|--------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
+| [set_fields_count(number, widths)](https://mcorino.github.io/wxRuby3/Wx/StatusBar.html#set_fields_count-instance_method) | Sets the number of fields, and optionally the field widths for the StatusBar. By default only a single field is created. |
+| [get_status_text(i)](https://mcorino.github.io/wxRuby3/Wx/StatusBar.html#get_status_text-instance_method)                | Gets the status text for the i-th field currently being display on the StatusBar.                                        |
+| [set_status_text(text, i)](https://mcorino.github.io/wxRuby3/Wx/StatusBar.html#set_status_text-instance_method)          | Sets the status text for the i-th field to be displayed on the StatusBar.                                                |
+| [set_min_height(height)](https://mcorino.github.io/wxRuby3/Wx/StatusBar.html#set_min_height-instance_method)             | Sets the minimal possible height for the status bar. (actual size may vary due to font size)                             |
 
 ## Example Code
 
