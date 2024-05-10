@@ -13,7 +13,7 @@ The StaticLine widget is a simple line that is drawn on the window. The size of 
 
 ## wxRuby StaticLine syntax
 
-The syntax for creating a RadioButton widget in wxRuby is as follows:
+The syntax for creating a StaticLine widget in wxRuby is as follows:
 
 ```ruby
 rb = Wx::StaticLine.new(parent, id, pos, size, style, name)
