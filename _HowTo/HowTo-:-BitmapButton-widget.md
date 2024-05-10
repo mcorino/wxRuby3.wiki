@@ -45,8 +45,8 @@ Available styles for the BitmapButton widget:
 
 In this example we will create two BitmapButtons and assign two bitmap images to them.
 
-Using [Wx.Bitmap](https://mcorino.github.io/wxRuby3/Wx.html#Bitmap-class_method) we can load a bitmap image into our 
-code, ready for use.
+Using the [Wx.Bitmap](https://mcorino.github.io/wxRuby3/Wx.html#Bitmap-class_method) method we can load a bitmap image 
+into our code, ready for use.
 
 ```ruby
 require 'wx'
