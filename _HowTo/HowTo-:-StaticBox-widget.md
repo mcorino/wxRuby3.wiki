@@ -19,7 +19,7 @@ This is similar to how we make widgets children of the Frame itself or the Panel
 The syntax for creating a StaticBox widget in wxRuby is as follows:
 
 ```ruby
-rb = Wx::StaticBox.new(parent, id, pos, size, style, name)
+sb = Wx::StaticBox.new(parent, id, pos, size, style, name)
 ```
 
 Parameter descriptions:

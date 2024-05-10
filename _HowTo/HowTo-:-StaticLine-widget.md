@@ -16,7 +16,7 @@ The StaticLine widget is a simple line that is drawn on the window. The size of 
 The syntax for creating a StaticLine widget in wxRuby is as follows:
 
 ```ruby
-rb = Wx::StaticLine.new(parent, id, pos, size, style, name)
+sl = Wx::StaticLine.new(parent, id, pos, size, style, name)
 ```
 
 Parameter descriptions:

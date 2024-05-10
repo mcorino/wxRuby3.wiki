@@ -14,7 +14,7 @@ complete list of options will be included here together with code examples for y
 The syntax for creating a ComboBox widget in wxRuby is as follows:
 
 ```ruby
-rb = Wx::ComboBox.new(parent, id, value, pos, size, choices, style, validator, name)
+cb = Wx::ComboBox.new(parent, id, value, pos, size, choices, style, validator, name)
 ```
 
 Parameter descriptions:

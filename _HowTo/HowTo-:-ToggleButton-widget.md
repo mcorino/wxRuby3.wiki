@@ -14,7 +14,7 @@ complete list of options will be included here together with code examples for y
 The syntax for creating a ToggleButton widget in wxRuby is as follows:
 
 ```ruby
-rb = Wx::ToggleButton.new(parent, id, label, pos, size, style, validator, name)
+tb = Wx::ToggleButton.new(parent, id, label, pos, size, style, validator, name)
 ```
 
 Parameter descriptions:
