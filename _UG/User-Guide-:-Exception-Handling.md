@@ -6,19 +6,28 @@
 
 # wxRuby Exception Handling
 
-The wxRuby library should (!) be completely exception safe, i.e. Ruby code raising an exception should not leak into
-the wrapped wxWidgets C++ code and cause unexpected exception handling or (worse) segmentation faults and should be
-handled in ways expected of Ruby applications.
+Ruby standard library and application code commonly uses raising exceptions as a way to signal erroneous conditions like
+too few/many arguments, type errors etc. Application code can either catch (`rescue`) such exceptions and attempt 
+corrective procedures and/or gracefully handle shutdowns or it can let the exception propagate to be (possibly) caught 
+somewhere else up the call stack (possibly leading to the default behaviour when not caught, i.e. program exit with a 
+printed stack trace).
 
-As the wxWidgets library does not use exceptions for it's public API any raised exceptions should come either from the
-wxRuby wrapper code (signalling mostly typical Ruby-ish error situations like ArgumentError, TypeError and such) or from
-your own Ruby application code.
+The C++ wxWidgets library on the other hand does not use or handle any exceptions (which is probably mostly due to the
+fact that some of the UI frameworks is encapsulates and integrates with do not either). Propagating Ruby exceptions (as 
+C++ exceptions) from Ruby code called from the wxRuby C++ wrapper code is therefor a bad idea as the wxWidgets code does 
+not expect any which may lead to unexpected results and often even segfaults. 
 
-Any exceptions raised from wxRuby wrapper code signal coding errors that need to be rectified.
+The wxRuby extension library code will therefor protect against Ruby exceptions 'leaking' from called Ruby code and 
+prevent propagation to the wrapped wxWidgets C++ code. Instead any 'leaked' exceptions caught will be reported (standard
+Ruby exception error message format with call stack) and an application exit will be forced with non-zero exit code 
+(i.e. a 'fail fast' strategy is implemented).<br>
+The wxRuby library should (!) be completely exception resistant, i.e. raised exceptions leaking from Ruby application code
+should not propagate into the wrapped wxWidgets C++ library code and cause unexpected exception handling.
 
 As far as handling application code exceptions is concerned the same advice applies as for wxWidgets itself; do **NOT**
-let exceptions escape your event handlers meaning that if you can reasonably expect application code to raise exceptions
-you should make sure to catch any such exceptions within the context of the event handler like:
+let exceptions escape your event handlers (as well as from any Wx class method overloads as these may also be called 
+from the extension library's C++ wrapper code) meaning that if you can reasonably expect application code to raise 
+exceptions you should make sure to catch any such exceptions within the context of the event handler (or overload) like:
 
 ```ruby
 class MyForm < Wx::Frame
@@ -48,8 +57,3 @@ class MyForm < Wx::Frame
   
 end
 ```
-
-In wxRuby event handler code is executed in an exception safe way which will capture any leaking exceptions. As wxRuby
-however has no idea why this exception was raised and how to handle it, the result will be an exit of the main event loop
-of the running [Wx::App](https://mcorino.github.io/wxRuby3/Wx/App.html) instance and re-raising the exception to be handled by Ruby like any unhandled application
-exception.
