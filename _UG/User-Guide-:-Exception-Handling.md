@@ -13,7 +13,7 @@ somewhere else up the call stack (possibly leading to the default behaviour when
 printed stack trace).
 
 The C++ wxWidgets library on the other hand does not use or handle any exceptions (which is probably mostly due to the
-fact that some of the UI frameworks is encapsulates and integrates with do not either). Propagating Ruby exceptions (as 
+fact that some of the UI frameworks it encapsulates and integrates with do not either). Propagating Ruby exceptions (as 
 C++ exceptions) from Ruby code called from the wxRuby C++ wrapper code is therefor a bad idea as the wxWidgets code does 
 not expect any which may lead to unexpected results and often even segfaults. 
 
