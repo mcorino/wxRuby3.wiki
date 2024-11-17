@@ -395,19 +395,21 @@ which are only safe to access within the execution scope of the event handler th
 If you *need* (really?) to store a reference to such an object do so to a cloned version (see [Wx::Event#clone](https://mcorino.github.io/wxRuby3/Wx/Event.html#clone-instance_method)) and **not**
 to the original object otherwise you **will** run into 'Object already deleted' exceptions.
 
-Only user defined events instantiated in Ruby code (or cloned Event objects) will be subject to Ruby's normal life cycle
+Only (user defined) events instantiated in Ruby code (or cloned Event objects) will be subject to Ruby's normal life cycle
 rules (GC).
-This means that when you instantiate a user defined event and pass it to [Wx::EvtHandler#process_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#process_event-instance_method) it would be possible
+This means that when you instantiate a (user defined) event and pass it to [Wx::EvtHandler#process_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#process_event-instance_method) it would be possible
 to directly store the reference to such an Event object passed to it's event handler. You have to **know** for sure though
 (see below). So, in case of doubt (or to be safe) use [Wx::Event#clone](https://mcorino.github.io/wxRuby3/Wx/Event.html#clone-instance_method).
 
-Another 'feature' to be aware of is the fact that when passing an (user instantiated) Event object to
-[Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method)
-or [Wx::EvtHandler#add_pending_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#add_pending_event-instance_method) the Ruby event instance is unlinked from it's C++ counterpart (or in the case of user
-defined events a cloned instance is associated with it's C++ counterpart) before being queued and the C++ side now takes ownership
-(and will delete the Event object when handled).  
-As a result this means that even in the case of a user defined Event object any event handler triggered by a asynchronously
-processed event will be handling a temporary Event object.
-Additionally this also means that any Event object passed to [Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method) or
-[Wx::EvtHandler#add_pending_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#add_pending_event-instance_method)
-is essentially invalidated after these methods return and should not be referenced anymore.
+Another 'feature' to be aware of is the fact that when passing a(n) (user instantiated) event object to
+[Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method) the event object will be 'disowned', i.e. the Ruby instance will not control the lifecycle 
+of it's C++ counterpart anymore. Instead the C++ side takes ownership and will delete the Event object when asynchronously 
+handled (also unlinking the Ruby instance at that point). Therefor the Ruby event object should be considered discarded 
+from the moment the [Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method) returns (the internal tracking of wxRuby3 will keep the Ruby instance 
+alive until it has been handled).
+
+The [Wx::EvtHandler#add_pending_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#add_pending_event-instance_method) method also queues events to be asynchronously handled but does so by queuing 
+a (shallow) copy of the Ruby event object passed. Therefor in this case the event object originally passed to [Wx::EvtHandler#add_pending_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#add_pending_event-instance_method)
+remains valid after this method returns. Altering the state of this object will not affect the queued copy (see the 
+documentation of [Wx::EvtHandler#add_pending_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#add_pending_event-instance_method) regarding potential issues regarding Ruby member objects and 
+overriding #initialize_clone to implement deep copying to overcome such issues). 
