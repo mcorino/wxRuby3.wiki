@@ -315,24 +315,13 @@ class MyWindow < Wx::Frame
   def initialize(title)
     super(nil, title: title)
     @panel = Wx::Panel.new(self)
-
-    sizer = Wx::HBoxSizer.new
     
-    wrapper = Wx::WrapSizer.new(Wx::HORIZONTAL, 0) # or Wx::HWrapSizer.new(0)
+    sizer = Wx::WrapSizer.new(Wx::HORIZONTAL, 0) # or Wx::HWrapSizer.new(0)
 
-    [ [Wx::Button.new(@panel, label: "1"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "2"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "3"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "4"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "5"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "6"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "7"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "8"), 0, Wx::ALL, 15],
-      [Wx::Button.new(@panel, label: "9"), 0, Wx::ALL, 15] 
-    ].each { |args| wrapper.add(*args) } 
+    15.times do |i|
+      sizer.add(Wx::CheckBox.new(@panel, label: "Option #{'%.2i' % (i+1)}"), 0, Wx::ALL, 12)
+    end
 
-    sizer.add(wrapper, Wx::SizerFlags.new(1).expand.border(Wx::TOP|Wx::LEFT, 25))
-    
     @panel.sizer = sizer
 
     centre
