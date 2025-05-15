@@ -201,7 +201,7 @@ of combining several different types of Sizers. This can be done by simply nesti
 limitation to this ability. 
 
 - StaticBoxSizer (a variant of BoxSizer)
-- WrapSizer (aother variant of BoxSizer)
+- WrapSizer (another variant of BoxSizer)
 - GridSizer
 - FlexGridSizer
 - GridBagSizer
