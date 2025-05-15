@@ -6,7 +6,7 @@
 
 # wxRuby StaticBoxSizer Tutorial
 
-In this tutorial we will discuss the wxRuby StaticBoxSizer Layout Sizer.
+In this tutorial we will discuss the wxRuby [StaticBoxSizer](https://mcorino.github.io/wxRuby3/Wx/StaticBoxSizer.html) Layout Sizer.
 
 The BoxSizer is one of the sizers in wxRuby designed to help with the layout management of widgets in the window. The
 StaticBoxSizer is just a variant of the BoxSizer, with a single difference.

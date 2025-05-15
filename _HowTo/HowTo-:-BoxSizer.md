@@ -6,7 +6,7 @@
 
 # wxRuby BoxSizer Tutorial
 
-In this tutorial we will discuss the wxRuby BoxSizer Layout Sizer.
+In this tutorial we will discuss the wxRuby [BoxSizer](https://mcorino.github.io/wxRuby3/Wx/BoxSizer.html) Layout Sizer.
 
 The BoxSizer is one of the sizers in wxRuby designed to help with the layout management of widgets in the window. The 
 BoxSizer is the most basic and commonly used Sizer in wxRuby. Every GUI library has a Layout manager like the BoxSizer.

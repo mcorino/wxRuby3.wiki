@@ -6,7 +6,7 @@
 
 # wxRuby FlexGridSizer Tutorial
 
-In this tutorial we will discuss the wxRuby FlexGridSizer Layout Sizer.
+In this tutorial we will discuss the wxRuby [FlexGridSizer](https://mcorino.github.io/wxRuby3/Wx/FlexGridSizer.html) Layout Sizer.
 
 The BoxSizer is one of the sizers in wxRuby designed to help with the layout management of widgets in the window. The 
 FlexGridSizer inherits from GridSizer, so it’s mostly the same. The difference is with the ability to modify rows and 

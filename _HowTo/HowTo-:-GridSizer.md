@@ -6,7 +6,7 @@
 
 # wxRuby GridSizer Tutorial
 
-In this tutorial we will discuss the wxRuby GridSizer Layout Sizer.
+In this tutorial we will discuss the wxRuby [GridSizer](https://mcorino.github.io/wxRuby3/Wx/GridSizer.html) Layout Sizer.
 
 The BoxSizer is one of the sizers in wxRuby designed to help with the layout management of widgets in the window. As the 
 name suggests, it creates a grid of rows and columns in which widgets can be placed.
