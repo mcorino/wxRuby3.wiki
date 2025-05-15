@@ -11,14 +11,18 @@ In this tutorial we will discuss the wxRuby GridSizer Layout Sizer.
 The BoxSizer is one of the sizers in wxRuby designed to help with the layout management of widgets in the window. As the 
 name suggests, it creates a grid of rows and columns in which widgets can be placed.
 
-Below is the syntax and arguments for creating the GridSizer.
+Below is the possible syntax and arguments for creating the GridSizer.
 
 ```ruby
 Wx::GridSizer.new(rows, cols, vgap, hgap)
+Wx::GridSizer.new(cols, vgap, hgap)
+Wx::GridSizer.new(rows, cols, gap)
+Wx::GridSizer.new(cols, gap)
 ```
 
-The first two arguments are for the number of rows and columns, and the third and fourth determine the vertical and 
-horizontal distance (padding) between the rows and columns.
+The `rows` and `cols`  arguments are for the number of rows and columns, and the `vgap` and `hgap` arguments (or just `gap`) 
+determine the vertical and horizontal (or both for `gap`, which can be both an array of two integers or a Wx::Size) distance 
+(padding) between the rows and columns.
 
 > **Note**: When creating a GridSizer only the number of columns in the grid needs to be specified using the `cols` argument. 
 > The number of rows will be deduced automatically depending on the number of the elements added to the sizer. If a constructor 
