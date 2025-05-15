@@ -26,6 +26,7 @@
       - [[BoxSizer|HowTo-:-BoxSizer]]
       - [[StaticBoxSizer|HowTo-:-StaticBoxSizer]]
       - [[GridSizer|HowTo-:-GridSizer]]
+      - [[FlexGridSizer|HowTo-:-FlexGridSizer]]
 
   - **Drawing Guides**
     - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
