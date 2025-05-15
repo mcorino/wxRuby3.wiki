@@ -23,6 +23,7 @@
     - [[MenuBar widget and menus|HowTo-:-MenuBar-widget-and-menus]]
     - [[ToolBar widget|HowTo-:-ToolBar-widget]]
     - [[Layout widgets with Sizers|HowTo-:-Layout-widgets-with-Sizers]]
+      - [[BoxSizer|HowTo-:-BoxSizer]]
 
   - **Drawing Guides**
     - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
