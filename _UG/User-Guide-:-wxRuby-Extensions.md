@@ -7,14 +7,14 @@
 # Keyword Constructors
 
 The **Keyword Constructors** extension allows the use of Ruby hash-style
-keyword arguments in constructors of common WxWidgets Windows, Frame,
+keyword arguments in constructors of common wxRuby Windows, Frame,
 Dialog and Control classes.
 
 ## Introduction
 
-Building a GUI in WxWidgets involves lots of calls to `new`, but
-these methods often have long parameter lists. Often the default
-values for many of these parameters are correct. For example, if
+Building a GUI in wxRuby involves lots of calls to `new`, but
+these methods often have long (optional) argument lists. Often the default
+values for many of these arguments are correct. For example, if
 you're using a sizer-based layout, you usually don't want to specify a
 size for widgets, but you still have to type
 
@@ -62,7 +62,7 @@ automatically (all such automatically-assigned IDs are negative and so
 will not conflict with any user-defined IDs as long as they are positive).
 
 There are occasions when a specific ID does need to be used - for
-example, to tell WxWidgets that a button is a 'stock' item, so that it
+example, to tell wxRuby that a button is a 'stock' item, so that it
 can be displayed using platform-standard text and icon. To do this,
 simply pass an :id argument to the constructor - here, the system's
 standard 'preview' button
@@ -71,7 +71,7 @@ standard 'preview' button
 
 ## Class-specific arguments
 
-The arguments `:size`, `:pos` and `:style` are common to many WxWidgets
+The arguments `:size`, `:pos` and `:style` are common to many wxRuby
 window classes. The `new` methods of these classes also have
 parameters that are specific to those classes; for example, the text
 label on a button, or the initial value of a text control.
@@ -100,8 +100,8 @@ desired.
 
 ## Handling complex defaults or version differences
 
-To support complex (context dependent) defaults and/or auto conversion
-of arguments for backwards compatibility the keyword constructors
+To support complex (context-dependent) defaults and/or auto conversion
+of arguments for backwards compatibility, the keyword constructors
 extension allows the definition of lambdas or procs to be associated
 with a parameter specification.
 
@@ -142,4 +142,86 @@ since this will not work as you expect it to:
 ```ruby
 # only sets the value of a local variable 'size'
 size = Wx::Size.new
+```
+
+# Initializer blocks
+
+All wxRuby Windows, Frame, Dialog, Control and Sizer classes support construction initialization blocks. When 
+constructing instances of these classes, a Ruby block can be provided that will be executed after the construction of
+the instance passing the instance as the single argument for the block.
+
+When, for example, creating a frame window with a panel with some widgets, this could be coded like this:
+
+```ruby
+class MyWindow < Wx::Frame
+  def initialize(title)
+    super(nil, title: title)
+    Wx::Panel.new(self) do |panel|
+      
+      Wx::HBoxSizer.new do |wrapper|
+    
+        Wx::FlexGridSizer.new(3, 2, 5, 5) do |sizer|
+        
+          [[Wx::StaticText.new(panel, label: 'Username')],
+           [Wx::TextCtrl.new(panel), 0, Wx::EXPAND],
+           [Wx::StaticText.new(panel, label: 'Password')],
+           [Wx::TextCtrl.new(panel), 0, Wx::EXPAND],
+           [Wx::StaticText.new(panel, label: 'Address')],
+           [Wx::TextCtrl.new(panel, style: Wx::TE_MULTILINE|Wx::TE_NO_VSCROLL), 0, Wx::EXPAND]
+          ].each { |args| sizer.add(*args) }
+        
+          sizer.add_growable_row(2, 1)
+          sizer.add_growable_col(1, 1)
+        end
+        
+        wrapper.add(sizer, Wx::SizerFlags.new(1).expand.border(Wx::ALL, 15))
+        
+        panel.sizer = wrapper
+      end
+    end
+    
+    centre
+  end
+end
+```
+
+This can help structure the code and make it more comprehensible.
+
+As the return value constructor+block combination still is the newly constructed instance, the above example could even
+be coded like this:
+
+```ruby
+require 'wx'
+
+class MyWindow < Wx::Frame
+  def initialize(title)
+    super(nil, title: title)
+    Wx::Panel.new(self) do |panel|
+
+      panel.sizer = Wx::HBoxSizer.new do |wrapper|
+
+        wrapper.add(Wx::FlexGridSizer.new(3, 2, 5, 5) do |sizer|
+        
+          [[Wx::StaticText.new(panel, label: 'Username')],
+           [Wx::TextCtrl.new(panel), 0, Wx::EXPAND],
+           [Wx::StaticText.new(panel, label: 'Password')],
+           [Wx::TextCtrl.new(panel), 0, Wx::EXPAND],
+           [Wx::StaticText.new(panel, label: 'Address')],
+           [Wx::TextCtrl.new(panel, style: Wx::TE_MULTILINE|Wx::TE_NO_VSCROLL), 0, Wx::EXPAND]
+          ].each { |args| sizer.add(*args) }
+        
+          sizer.add_growable_row(2, 1)
+          sizer.add_growable_col(1, 1)
+        end, Wx::SizerFlags.new(1).expand.border(Wx::ALL, 15))
+      end
+    end
+    
+    centre
+  end
+end
+
+Wx::App.run do
+  window = MyWindow.new("wxRuby FlexGridSizer Guide")
+  window.show
+end
 ```

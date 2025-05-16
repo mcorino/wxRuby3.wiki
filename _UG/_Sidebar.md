@@ -33,6 +33,7 @@
   - [[wxRuby Extensions|User-Guide-:-wxRuby-Extensions]]
     - [[Keyword constructors|User-Guide-:-wxRuby-Extensions#keyword-constructors]]
     - [[Ruby-style accessors|User-Guide-:-wxRuby-Extensions#ruby-style-accessors]]
+    - [[Initialization blocks|User-Guide-:-wxRuby-Extensions#initialization-blocks]]
   - [[Exception Handling|User-Guide-:-Exception-Handling]]
   - [[Locating and loading art|User-Guide-:-Locating-and-loading-art]]
   - [[Drawing and Device Contexts|User-Guide-:-Drawing-and-Device-Contexts]]
