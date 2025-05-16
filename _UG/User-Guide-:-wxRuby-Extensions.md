@@ -218,3 +218,44 @@ class MyWindow < Wx::Frame
   end
 end
 ```
+
+# Ruby Enumerators
+
+Many wxRuby classes (Windows or others) provide methods with which lists of contained elements can be retrieved or 
+contained ("child") elements can be iterated. <br/>
+Examples of this are [Wx::Window#get_children](https://mcorino.github.io/wxRuby3/Wx/Window.html#get_children-instance_method), 
+[Wx::TreeCtrl#get_first_child](https://mcorino.github.io/wxRuby3/Wx/TreeCtrl.html#get_first_child-instance_method)/[Wx::TreeCtrl#get_next_child](https://mcorino.github.io/wxRuby3/Wx/TreeCtrl.html#get_next_child-instance_method) and
+[Wx::Sizer#get_children](https://mcorino.github.io/wxRuby3/Wx/Sizer.html#get_children-instance_method).
+
+In order to provide better Ruby style enumeration options (most) classes providing these kind of methods have been enhanced 
+with enumerator methods like [Wx::Window#each_child](https://mcorino.github.io/wxRuby3/Wx/Window.html#each_child-instance_method), [Wx::TreeCtrl#each_item_child](https://mcorino.github.io/wxRuby3/Wx/TreeCtrl.html#each_item_child-instance_method) and [Wx::Sizer#each_child](https://mcorino.github.io/wxRuby3/Wx/Sizer.html#each_child-instance_method).
+These enumerator methods can either be called with a block to be called for each element enumerated for classic style
+Ruby enumeration or called without a block to return a more modern Ruby `Enumerator` instance.
+
+To enumerate the child elements placed in a Sizer the following is possible:
+
+```ruby
+# classic enumeration
+sizer.each_child do |szr_item|
+  
+  if szr_item.spacer?
+    puts 'Spacer item'
+  elsif szr_item.window?
+    puts 'Window item'
+  elsif szr_item.sizer?
+    puts 'Sizer item'
+  else
+    puts 'Oops! Unknown item'
+  end
+
+end
+
+# or modern enumeration
+puts "Sizer contains #{sizer.each_child.select { |szr_item| szr_item.window? }.size} Window items"
+```
+
+In some the containment and iteration are such essential class features that a standard `#each` method is provided and
+the `Enumerable` module has been mixed in. See [Wx::TreeCtrl](https://mcorino.github.io/wxRuby3/Wx/TreeCtrl.html) for example.
+
+Check the [reference documentation](https://mcorino.github.io/wxRuby3) for a class in case iteration of child elements is needed to see if enumerator methods
+are available.
