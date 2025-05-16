@@ -191,8 +191,6 @@ As the return value constructor+block combination still is the newly constructed
 be coded like this:
 
 ```ruby
-require 'wx'
-
 class MyWindow < Wx::Frame
   def initialize(title)
     super(nil, title: title)
@@ -218,10 +216,5 @@ class MyWindow < Wx::Frame
     
     centre
   end
-end
-
-Wx::App.run do
-  window = MyWindow.new("wxRuby FlexGridSizer Guide")
-  window.show
 end
 ```
