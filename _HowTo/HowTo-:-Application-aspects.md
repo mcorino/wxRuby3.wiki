@@ -48,7 +48,7 @@ is the base for [Wx::ClientDC](https://mcorino.github.io/wxRuby3/Wx/ClientDC.htm
 [Wx::GCDC](https://mcorino.github.io/wxRuby3/Wx/GCDC.html) and [Wx::PrinterDC](https://mcorino.github.io/wxRuby3/Wx/PrinterDC.html). If your
 drawing functions have [Wx::DC](https://mcorino.github.io/wxRuby3/Wx/DC.html) as a parameter, you can pass any of these 
 DCs to the function, and thus use the same code to draw to several different devices. You can draw using the member 
-functions of [Wx::DC](https://mcorino.github.io/wxRuby3/Wx/DC.html, such as [Wx::DC#draw_line](https://mcorino.github.io/wxRuby3/Wx/DC.html#draw_line-instance_method) 
+functions of [Wx::DC](https://mcorino.github.io/wxRuby3/Wx/DC.html), such as [Wx::DC#draw_line](https://mcorino.github.io/wxRuby3/Wx/DC.html#draw_line-instance_method) 
 and [Wx::DC#draw_text](https://mcorino.github.io/wxRuby3/Wx/DC.html#draw_text-instance_method). Control colour on a window 
 ([Wx::Colour](https://mcorino.github.io/wxRuby3/Wx/Colour.html))) with brushes ([Wx::Brush](https://mcorino.github.io/wxRuby3/Wx/Brush.html)) 
 and pens ([Wx::Pen](https://mcorino.github.io/wxRuby3/Wx/Pen.html)).
