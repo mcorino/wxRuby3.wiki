@@ -25,8 +25,10 @@
     - [[Layout widgets with Sizers|HowTo-:-Layout-widgets-with-Sizers]]
       - [[BoxSizer|HowTo-:-BoxSizer]]
       - [[StaticBoxSizer|HowTo-:-StaticBoxSizer]]
+      - [[WrapSizer|HowTo-:-WrapSizer]]
       - [[GridSizer|HowTo-:-GridSizer]]
       - [[FlexGridSizer|HowTo-:-FlexGridSizer]]
+      - [[GridBagSizer|HowTo-:-GridBagSizer]]
 
   - **Drawing Guides**
     - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
