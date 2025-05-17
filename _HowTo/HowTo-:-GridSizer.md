@@ -79,7 +79,7 @@ Remember to use the [#set_sizer](https://mcorino.github.io/wxRuby3/Wx/Panel.html
 ## Other GridSizers in wxRuby
 
 There are several other types of GridSizers that inherit some of it’s functionality while adding in some new feature of 
-their own. There is FlexGridSizer, which can have rows and columns of different sizes. GridBagSizer which inherits from 
+their own. There is [[FlexGridSizer|HowTo-:-FlexGridSizer]], which can have rows and columns of different sizes. [[GridBagSizer|HowTo-:-GridBagSizer]] which inherits from 
 FlexGridSizer, is another GridSizer variant, adding in the ability to place widgets at specific locations in the grid.
 
 Follow the links in the guide on [[layout managers in wxRuby|HowTo-:-Layout-widgets-with-Sizers]] to learn more about them, 

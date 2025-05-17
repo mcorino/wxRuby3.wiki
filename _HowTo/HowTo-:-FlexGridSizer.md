@@ -105,14 +105,14 @@ The output:
 
 ## Other Sizers in wxRuby
 
-There are many other Sizers in wxRuby that you can use instead of BoxSizer. In fact, the best layouts are often the result 
+There are many other Sizers in wxRuby that you can use instead of FlexGridSizer. In fact, the best layouts are often the result 
 of combining several different types of Sizers. This can be done by simply nesting them into each other. There is no 
 limitation to this ability. 
 
-- StaticBoxSizer (a variant of BoxSizer)
-- WrapSizer (another variant of BoxSizer)
-- GridSizer
-- FlexGridSizer
-- GridBagSizer
+- [[BoxSizer|HowTo-:-BoxSizer]]
+- [[StaticBoxSizer|HowTo-:-StaticBoxSizer]] (a variant of BoxSizer)
+- [[WrapSizer|HowTo-:-WrapSizer]] (another variant of BoxSizer)
+- [[GridSizer|HowTo-:-GridSizer]]
+- [[GridBagSizer|HowTo-:-GridBagSizer]] (a variant of FlexGridSizer)
 
 You can learn more about these sizers by reading the guide on [[layout managers in wxRuby|HowTo-:-Layout-widgets-with-Sizers]].
