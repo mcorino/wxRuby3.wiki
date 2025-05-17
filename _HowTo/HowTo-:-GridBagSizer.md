@@ -134,6 +134,6 @@ limitation to this ability.
 - [[StaticBoxSizer|HowTo-:-StaticBoxSizer]] (a variant of BoxSizer)
 - [[WrapSizer|HowTo-:-WrapSizer]] (another variant of BoxSizer)
 - [[GridSizer|HowTo-:-GridSizer]]
-- [[FlexGridSizer|HowTo-:-FlexGridSizer]]
+- [[FlexGridSizer|HowTo-:-FlexGridSizer]] (a variant of GridSizer)
 
 You can learn more about these sizers by reading the guide on [[layout managers in wxRuby|HowTo-:-Layout-widgets-with-Sizers]].
