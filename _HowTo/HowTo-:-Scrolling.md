@@ -142,6 +142,8 @@ The output:
 
 ![screenshot2](assets/howto-scrolling-2.png)
 
+> **Note**: To run this example you will need the image file too. Download this [here](assets/motyl.png).
+
 ## Synchronize two scrolling widgets
 
 In some cases, it can be necessary to have two scrolling widgets displayed of which the view needs to be synchronized when
@@ -236,3 +238,5 @@ end
 The output:
 
 ![screenshot3](assets/howto-scrolling-3.png)
+
+> **Note**: To run this example you will need the image file too. Download this [here](assets/motyl.png).
