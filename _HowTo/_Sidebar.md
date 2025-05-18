@@ -29,10 +29,10 @@
       - [[GridSizer|HowTo-:-GridSizer]]
       - [[FlexGridSizer|HowTo-:-FlexGridSizer]]
       - [[GridBagSizer|HowTo-:-GridBagSizer]]
+    - [[Scrolling|HowTo-:-Scrolling]]
 
   - **Drawing Guides**
     - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
-    - [[Drawing on a Scrolling Canvas|HowTo-:-Drawing-on-a-Scrolling-Canvas]]
     - [[Creating a custom drawn widget|HowTo-:-Creating-a-custom-drawn-widget]]
     - [[Creating an oddly shaped widget|HowTo-:-Creating-an-oddly-shaped-widget]]
 
