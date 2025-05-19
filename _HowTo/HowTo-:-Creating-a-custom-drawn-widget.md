@@ -173,3 +173,7 @@ end
 The output:
 
 ![screenshot1](assets/howto-custom-drawn-widget-1.png)
+
+## Flickering
+
+If you have flickering problems, see [[To avoid flickering in Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas#to-avoid-flickering]]
