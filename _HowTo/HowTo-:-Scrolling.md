@@ -69,15 +69,17 @@ The output:
 
 ## Scrolling image widget
 
-Below is a simple example of a single scrolling widgets displaying an image larger than the viewing area using [Wx::ScrolledControl](https://mcorino.github.io/wxRuby3/Wx/ScrolledControl.html).
+Below is a simple example of a simple scrolling widget displaying an image larger than the viewing area using [Wx::ScrolledCanvas](https://mcorino.github.io/wxRuby3/Wx/ScrolledCanvas.html).
 
-As this simple widget does not process any user input itself (other than handling scrolling directions) it could just as
-easily be build based on [Wx::ScrolledCanvas](https://mcorino.github.io/wxRuby3/Wx/ScrolledCanvas.html). Just try replacing [Wx::ScrolledControl](https://mcorino.github.io/wxRuby3/Wx/ScrolledControl.html) for [Wx::ScrolledCanvas](https://mcorino.github.io/wxRuby3/Wx/ScrolledCanvas.html). 
+This simple widget could just as easily be build based on [Wx::ScrolledControl](https://mcorino.github.io/wxRuby3/Wx/ScrolledControl.html). 
+Just try replacing [Wx::ScrolledCanvas](https://mcorino.github.io/wxRuby3/Wx/ScrolledCanvas.html) for [Wx::ScrolledControl](https://mcorino.github.io/wxRuby3/Wx/ScrolledControl.html).
+For most (if not all) custom widgets however it is advised to derive from ScrolledCanvas instead of ScrolledControl. See
+the documentation on [Wx::Control](https://mcorino.github.io/wxRuby3/Wx/Control.html) (the base for ScrolledControl) for more information. 
 
 ```ruby
 require 'wx'
 
-class ScrollingImage < Wx::ScrolledControl
+class ScrollingImage < Wx::ScrolledCanvas
     def initialize(parent, image_path, id=Wx::ID_ANY)
       super(parent, id)
       image = Wx::Image.new(image_path)
@@ -154,7 +156,7 @@ Below is a simple example of two synchronized scrolling image widgets.
 ```ruby
 require 'wx'
 
-class ScrollingImage < Wx::ScrolledControl
+class ScrollingImage < Wx::ScrolledCanvas
     def initialize(parent, image_path, id=Wx::ID_ANY)
       super(parent, id)
       image = Wx::Image.new(image_path)
