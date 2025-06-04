@@ -34,7 +34,7 @@
   - **Drawing Guides**
     - [[Drawing on a Panel Canvas|HowTo-:-Drawing-on-a-Panel-Canvas]]
     - [[Creating a custom drawn widget|HowTo-:-Creating-a-custom-drawn-widget]]
-    - [[Creating an oddly shaped widget|HowTo-:-Creating-an-oddly-shaped-widget]]
+    - [[Creating a custom shaped window|HowTo-:-Creating-a-custom-shaped-window]]
 
   - **Event Guides**
     - [[Events and threading|HowTo-:-Events-and-threading]]
