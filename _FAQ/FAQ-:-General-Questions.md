@@ -57,11 +57,11 @@ The key approaches for guaranteeing favourable responses are:
 
 Currently the following platforms are supported.
 
-| Platform                                                                                                                           | Ruby version(s)                                     | wxWidgets version(s) |
-|------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|----------------------|
-| Windows 10 (tested)<br>(most likely also Windows 11)                                                                               | Ruby >= 2.5<br>(RubyInstaller MSYS2-DevKit)         | wxWidgets >= 3.2     |
-| Linux (tested; all major AMD64 and ARM64 distributions: Ubuntu, Debian, Fedora, OpenSuSE and ArchLinux)<br>(most likely also i686) | Ruby >= 2.5                                         | wxWidgets >= 3.2     |
-| MacOS >= 10.10 using Cocoa (tested on AMD64 and ARM64 M1/M2 Chip)                                                                  | Ruby >= 2.5 (MacPorts, Homebrew, ruby-install, RVM) | wxWidgets >= 3.2     |
+| Platform                                                                                                                                               | Ruby version(s)                                            | wxWidgets version(s) |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|----------------------|
+| Windows >= 10                                                                                                                                          | Ruby >= 2.7<br>(RubyInstaller MSYS2-DevKit)                | wxWidgets >= 3.2     |
+| Linux (tested; all major AMD64 and ARM64 distributions: Ubuntu, Debian, Fedora, OpenSuSE, LinuxMint, Manjaro and ArchLinux)<br>(most likely also i686) | Ruby >= 2.7                                                | wxWidgets >= 3.2     |
+| MacOS >= 14 (MacOS 13 most likely also works) using Cocoa (tested on AMD64 and ARM64 M1/M2 Chip)                                                       | Ruby >= 2.7 (MacPorts, Homebrew, ruby-install, RVM, Rbenv) | wxWidgets >= 3.2     |
 
 ## What features does wxRuby3 support?
 
@@ -82,7 +82,7 @@ agreement or immediate response. Again the key approach is 'be polite'.
 
 This depends largely on 3 things:
 
-1. firstly the overall wxRuby3 support policy for wxWidgets features (see [[above|#What-features-does-wxRuby3-support]]);
+1. firstly the overall wxRuby3 support policy for wxWidgets features (see [above](#what-features-does-wxruby3-support));
 2. secondly the availability/support of platform-specific features by wxWidgets itself (see [here](https://www.wxwidgets.org/docs/faq/general/#specific));
 3. and thirdly compatibility of wxWidgets platform specific features with Ruby.
 
