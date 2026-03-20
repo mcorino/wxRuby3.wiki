@@ -4,7 +4,7 @@
 
 ## What is wxRuby3?
 
-**wxRuby3** is a (mostly) native extension library for Ruby based on the mature wxWidgets GUI toolkit for C++
+**wxRuby3** is a (mostly) native extension library for Ruby based on the mature [wxWidgets GUI toolkit for C++](https://wxwidgets.org)
 providing a framework to create cross-platform GUI applications with Ruby. It uses native widgets wherever possible to
 achieve GUI applications with the correct look, feel and behaviour on Windows, OSX and Linux.<br>
 **wxRuby3** aims to provide a comprehensive solution to developing professional-standard desktop applications in Ruby.
