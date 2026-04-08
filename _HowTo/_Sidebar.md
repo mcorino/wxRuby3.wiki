@@ -37,6 +37,6 @@
     - [[Creating a custom shaped window|HowTo-:-Creating-a-custom-shaped-window]]
 
   - **Event Guides**
-    - [[Events and threading|HowTo-:-Events-and-threading]]
+    - [[Events and concurrency|HowTo-:-Events-and-concurrency]]
     - [[Custom events|HowTo-:-Custom-events]]
     - [[Catching (key) events globally|HowTo-:-Catching-key-events-globally]]
