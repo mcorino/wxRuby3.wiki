@@ -39,10 +39,12 @@ This is a transparent process that does not require any user supplied support.
 ### Allowing Ruby threads to update the GUI
 
 As the event handling mechanism (event loop) in wxRuby is designed for single thread use it is not a good idea to
-synchronously _'send'_ events from Ruby threads (other than the main thread) as that may (likely) cause race conditions. 
+synchronously _send_ events from Ruby threads (other than the main thread) as that may (likely) cause race conditions. 
+Also it is important that the main thread running the GUI event loop does not get blocked waiting for update events from
+any other threads. \
 Thus, updating the GUI from Ruby threads (other than the main thread) requires thread-safe (asynchronously) posting of
 events in the event queue that the event loop in the main thread (when active again) can than detect and call any 
-registered event handlers for. For this wxRuby provides the thread-safe [Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method) 
+registered event handlers for. To do this wxRuby provides the threadsafe [Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method) 
 and [Wx::EvtHandler#call_after](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#call_after-instance_method) methods.
 
 In principle posting existing, standard, events may be all that is needed in very simple cases. If so, code like the 
@@ -66,6 +68,8 @@ There are basically two approaches to solve this:
 
 1. define and use custom events to post and handle;
 2. use the generic asynchronous processing support offered by [Wx::EvtHandler#call_after](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#call_after-instance_method).
+
+In addition, Ruby `Thread::Queue` can be used to safely communicate between threads.
 
 #### Using custom events
 
@@ -93,7 +97,7 @@ class ProgressUpdateEvent < Wx::CommandEvent
 end
 ```
 
-This custom event class can than be used to asynchronously queue events (using [Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method)) like this:
+This custom event class can then be used to asynchronously queue events (using [Wx::EvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#queue_event-instance_method)) like this:
 
 ```ruby
 # show ten gauges
@@ -139,7 +143,7 @@ Using this method the example above could be written as follows:
 end
 ```
 
-For a complete example regarding wxRuby threading see the [threaded](https://github.com/mcorino/wxRuby3/blob/master/samples/event/threaded.rb) example distributed with wxRuby3.
+For a complete example regarding wxRuby and threading see the [threaded](https://github.com/mcorino/wxRuby3/blob/master/samples/event/threaded.rb) example distributed with wxRuby3.
 
 #### Using Thread::Queue
 
@@ -167,23 +171,24 @@ end
 ```
 
 An event handler for some timer event or the idle event could then retrieve the update(s) from the queue in the main
-thread and update the GUI.
+thread and update the GUI. As it is important not to block the event loop for too long (to keep the application 
+responsive) the update(s) should be retrieved by a 'non-blocking' `#pop`, `#deq` or `#shift`. 
 
 For a complete example regarding wxRuby threading see the [threaded](https://github.com/mcorino/wxRuby3/blob/master/samples/event/threaded.rb) example distributed with wxRuby3.
 
 ## Fibers
 
-Ruby fibers do create separate threads but implement a cooperative concurrency model based on restartable code blocks.
+Ruby fibers do not create separate threads but implement a cooperative concurrency model based on restartable code blocks.
 Running Ruby fibers requires user supplied control code to resume and wait for fibers for as long as needed to complete
 the tasks run by the fibers. 
 
 In wxRuby this control can be handled by the handlers for regularly occurring events like the Idle event or Timer events.
 
 As fibers do not run in separate threads there are no special thread safety requirements for fibers (as long as they are 
-not run in a separate Thread or Ractor) but the fact that there is no preemptive scheduling does increase the risks for
+not run in a separate Thread or Ractor). However, the fact that there is no preemptive scheduling does increase the risks for
 event loop blocking. \
-Any fiber that runs a long lasting task will block the main thread (and with that in wxRuby3 the event loop) when the
-fiber is resumed and allowed to run it's course without yielding. To prevent blocking the GUI parts of the application it
+Any fiber that runs a long-lasting task will block the main thread (and with that in wxRuby3 the event loop) when the
+fiber is resumed and allowed to run its course without yielding. To prevent blocking the GUI parts of the application it
 is therefor imperative to organize the tasks in short lasting cycles while yielding in between cycles. Thus allowing the
 main thread time to resume the event loop before resuming a fiber again.
 
@@ -206,7 +211,7 @@ end
 An event handler for some timer event or the idle event could then regularly resume and retrieve the fiber update(s) 
 in the main thread and update the GUI (which could also be done from within the fiber and then yield without value).
 
-For a complete example regarding wxRuby fibers see the [threaded](https://github.com/mcorino/wxRuby3/blob/master/samples/event/threaded.rb) example distributed with wxRuby3.
+For a complete example regarding wxRuby and fibers see the [threaded](https://github.com/mcorino/wxRuby3/blob/master/samples/event/threaded.rb) example distributed with wxRuby3.
 
 ## Ractors
 
@@ -219,9 +224,100 @@ this provides the option of true parallelism for Ruby applications. \
 hierarchy that needs to be acquired for certain VM-global sensitive operations which will prevent all but a single Ractor
 instance to run.
 
-In regular Ruby applications this would only ever be for very short time slices that would not be really noticable in the
+In regular Ruby applications this would only ever be for very short time slices that would not be really noticeable in the
 parallel execution of the Ractor threads. Unfortunately it turns out that when calling a native method supplied by any 
 native extension (like wxRuby3) the global VM-lock will stay acquired by the Ractor thread executing the call for as long 
-as the call lasts. With long running methods like the event loop method provided by wxRuby3 that would mean (like with
+as the call lasts. With long-running methods like the event loop method provided by wxRuby3 that would mean (like with
 regular Thread tasks, see above) that (at least) while idling all other Ractor threads would be blocked essentially
 cancelling effective parallelism.
+
+The custom event loop implemented by wxRuby3 (see [Green threads](#green-threads)) solves this 'event loop idling' problem
+for Ractor threads as well though. The result is worry free 'parallelism' for Ractor threads.
+
+### Allowing Ruby Ractor threads to run
+
+To allow Ruby Ractor threads to be scheduled to run wxRuby3 implements a custom main event loop that makes sure that the
+Ractor threads are allowed to run. This is a transparent process that does not require any user supplied support.
+
+### Allowing Ruby threads to update the GUI
+
+Ractor threads require the same thread safety precautions as the Ruby green threads do with the added restriction that
+`Thread::Queue` can not be used to communicate between Ractor threads. Instead of `Thread::Queue` Ractor threads have (a) 
+built-in communication port(s) to exchange data in a threadsafe way.
+
+As it is not possible to `receive` data from Ractor ports in a non-blocking way it would be however strongly advisable to use
+the threadsafe event posting methods of wxRuby3 (see above). The object sharing restrictions of Ractor threads however,
+do not allow to pass wxRuby event handler instances (windows or otherwise) from the main thread to worker threads. \
+To work around this problem wxRuby3 provides the custom [Wx::EvtHandler#make_shared](https://mcorino.github.io/wxRuby3/Wx/EvtHandler.html#make_shared-instance_method)
+extension method for the `Wx::EvtHandler` class which will return a Ractor 'shareable' event handler reference. This reference
+is an instance of the custom extension class [Wx::RT::SharedEvtHandler](https://mcorino.github.io/wxRuby3/Wx/RT/SharedEvtHandler.html)
+which provides only two methods [Wx::RT::SharedEvtHandler#clone](https://mcorino.github.io/wxRuby3/Wx/RT/SharedEvtHandler.html#clone-instance_method) and
+[Wx::RT::SharedEvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/RT/SharedEvtHandler.html#queue_event-instance_method).
+
+The [Wx::RT::SharedEvtHandler#clone](https://mcorino.github.io/wxRuby3/Wx/RT/SharedEvtHandler.html#clone-instance_method) 
+method creates a duplicate, shareable, reference for the same event handler (Window or otherwise).
+
+The [Wx::RT::SharedEvtHandler#queue_event](https://mcorino.github.io/wxRuby3/Wx/RT/SharedEvtHandler.html#queue_event-instance_method)
+method allows to asynchronously queue events to be handled in the main threads event loop. The events queued **must** be
+[Wx::RT::ThreadEvent](https://mcorino.github.io/wxRuby3/Wx/RT/ThreadEvent.html) (or derived) instances.
+
+> **NOTE:** To ensure thread safety and allow for Ractor shareability issues the events posted by this method will **not**
+> maintain any Ruby state (instance variable, object identity). Only the core (C\++) event state will be transferred. The
+> main purpose of derived thread events is therefor the possibility to define and handle user defined event types.  
+
+Using these methods data can either be communicated using events or events can be used to communicate availability of
+data in a Ractor port in a non-blocking way like this:
+
+```ruby
+# show ten gauges and start ten Ractor worker threads each updating one gauge
+@gauges = []
+@workers = []
+10.times do |worker|
+  gauge = Wx::Gauge.new(panel, :range => STEPS)
+  pin = Ractor::Port.new
+  pmon = Ractor::Port.new
+  # pass in a shareable reference to the frame window containing the gauges
+  r = Ractor.new(worker, self.make_shared, pin) do |worker_id, evt_handler, pout|
+    # The long-running task
+    STEPS.times do | i |
+      sleep rand(100) / 50.0  # perform an iteration of the long-running task
+      # Update the main GUI asynchronously
+      pout.send(i+1) # send data over the Actor output port (non-blocking)
+      # create a thread event to signal the frame in the main thread
+      evt = Wx::RT::ThreadEvent.new
+      evt.set_int(worker_id) # pass the worker (gauge) id we're updating 
+      evt_handler.queue_event(evt) # asynchronously signal frame
+    end
+    pout.send(-1) # send 'ready' data
+    # signal the frame in the main thread
+    evt = Wx::RT::ThreadEvent.new
+    evt.set_int(worker_id)
+    evt_handler.queue_event(evt)
+  end
+  r.monitor(pmon) # start up the monitoring port
+  @gauges << gauge
+  @workers << [r, pin, pmon]
+  sizer.add(gauge, 0, Wx::GROW|Wx::ALL, 2)
+end
+
+# a thread event handler handles the posted updates  
+def on_thread_event(evt)
+  w = evt.get_int
+  step = @workers[w][1].receive # #receive is blocking but at this point we now know data is waiting
+  if step >= 0
+    update_gauge(w, step)
+  else
+    rc = @workers[w][2].receive # check the monitoring port now we know the Actor should have finished
+    Wx.message_box("Worker ##{w} aborted with error.", 'Worker Error',
+                   Wx::OK|Wx::CENTRE|Wx::ICON_ERROR, self) if rc == :aborted
+    @workers[w] << :stopped
+  end
+end
+
+```
+
+> **NOTE:** As the Ractor interface is still in development API differences between Ruby versions exist. The sample snippet
+> above shows code compatible with the Ruby 4.0 interface. Ruby 3.x requires slightly different coding. The full example
+> mentioned below provides sample coding for both versions.
+
+For a complete example regarding wxRuby fibers see the [threaded](https://github.com/mcorino/wxRuby3/blob/master/samples/event/threaded.rb) example distributed with wxRuby3.
