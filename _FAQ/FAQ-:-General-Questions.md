@@ -134,6 +134,11 @@ For all details concerning the various ins and outs of the wxRuby3 framework be 
 
 Details concerning all available classes and methods can be found in the [Reference documentation](https://mcorino.github.io/wxRuby3).
 
+The [[HowTo section|HowTo]] provides a series of starter tutorials on how to use various elements of wxRuby3.
+
+Also definitely worth to mention is the excellent wxRuby3 tutorial series by [rehali](https://github.com/rehali) which
+you can find [here](https://www.rehali.com/wxruby/).
+
 ## Can I help?
 
 Yes! The wxRuby3 projects welcomes ideas, bugfixes (corrections), (documentation) additions.
