@@ -1,6 +1,6 @@
 
 <img align="center" src="assets/logo-header.png">
- &nbsp;&nbsp;&nbsp;&nbsp; [[About|Home]] &nbsp;&nbsp;&nbsp;&nbsp; [[FAQ|Frequently-Asked-Questions]] &nbsp;&nbsp;&nbsp;&nbsp; [[User Guide|User-Guide]] &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://mcorino.github.io/wxRuby3">Reference documentation<a/>
+ &nbsp;&nbsp;&nbsp;&nbsp; [[About|Home]] &nbsp;&nbsp;&nbsp;&nbsp; [[FAQ|Frequently-Asked-Questions]] &nbsp;&nbsp;&nbsp;&nbsp; [[User Guide|User-Guide]] &nbsp;&nbsp;&nbsp;&nbsp; <a href="https://mcorino.github.io/wxRuby3">Reference documentation</a>
 
 ***
 
@@ -21,7 +21,7 @@ In regular Ruby applications the scheduler would normally take care of thread sw
 specific states of the application like waiting for IO for example (possibly assisted by user code explicitly passing
 control at certain points in the application). In wxRuby3 however the application often cycles idly in the main event
 loop which is (normally) run by wxWidgets and which has no knowledge of Ruby's Thread scheduler requirements which would block
-Thread switching at these times allowing only the main thread to run. \
+Thread switching at these times allowing only the main thread to run. 
 
 To solve this 'event loop idling' problem wxRuby3 implements a custom event loop that takes the Ruby threading requirements
 into account. The result is worry free 'preemptive' thread scheduling when using Ruby Thread instances.
